@@ -21,7 +21,9 @@
       "tinhChon": false,
       "hang": 1,
       "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 10233670,
+      "gtgdTB": 153.84
     },
     {
       "ma": "MBB",
@@ -41,8 +43,10 @@
       ],
       "tinhChon": true,
       "hang": 2,
-      "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản lớn, khối ngoại 5 phiên mua ròng mạnh, panel đạt chuẩn; vùng theo dõi 18,20–18,50.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản lớn, khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi 18,20–18,50 khi cung cạn.",
+      "doiTrend": false,
+      "klTB": 11895420,
+      "gtgdTB": 218.55
     },
     {
       "ma": "CTG",
@@ -62,8 +66,10 @@
       ],
       "tinhChon": true,
       "hang": 3,
-      "ghiChu": "⭐ ứng viên tinh chọn — Nền 29,65–30,10 còn giữ, panel đạt chuẩn; khối ngoại phiên cuối bán ròng nên cần test cạn cung trước khi nâng trạng thái.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 29,65–30,10 còn giữ, chất lượng đạt chuẩn; vùng mua trong nền khi test cạn cung, khối ngoại phiên cuối bán ròng nên không mua đuổi.",
+      "doiTrend": false,
+      "klTB": 4745940,
+      "gtgdTB": 141.92
     },
     {
       "ma": "KLB",
@@ -83,8 +89,10 @@
       ],
       "tinhChon": false,
       "hang": 4,
-      "ghiChu": "Vượt vùng đỉnh 52 tuần và trần nhiều phiên, nhưng giá đã tăng quá xa nền, khối ngoại bán ròng; chỉ chờ test sâu quanh 16,50, tuyệt đối không đuổi trần.",
-      "doiTrend": false
+      "ghiChu": "Vượt đỉnh 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/test sâu quanh 16,50, tuyệt đối không đuổi trần.",
+      "doiTrend": false,
+      "klTB": 2266640,
+      "gtgdTB": 32.51
     },
     {
       "ma": "TCB",
@@ -104,8 +112,10 @@
       ],
       "tinhChon": true,
       "hang": 5,
-      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, panel đạt chuẩn; theo dõi test lại 20,50–21,05, cần vượt vùng cản gần để xác nhận đổi trend.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 20,50–21,05 và cung cạn.",
+      "doiTrend": false,
+      "klTB": 14734820,
+      "gtgdTB": 308.18
     },
     {
       "ma": "ACB",
@@ -126,7 +136,9 @@
       "tinhChon": false,
       "hang": 6,
       "ghiChu": "Panel đạt chuẩn và khối ngoại 5 phiên dương nhẹ, nhưng giá đứng yên, yếu hơn nhóm ngân hàng trong phiên tăng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 7015360,
+      "gtgdTB": 140.06
     },
     {
       "ma": "VPB",
@@ -146,8 +158,10 @@
       ],
       "tinhChon": true,
       "hang": 7,
-      "ghiChu": "⭐ ứng viên tinh chọn — Đóng cửa cao nhất phiên, khối ngoại 5 phiên mua ròng, panel đạt chuẩn; theo dõi test lại 19,70–20,20.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Đóng cửa cao nhất phiên, khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 19,70–20,20.",
+      "doiTrend": false,
+      "klTB": 13383240,
+      "gtgdTB": 269.66
     },
     {
       "ma": "VCB",
@@ -167,8 +181,10 @@
       ],
       "tinhChon": false,
       "hang": 8,
-      "ghiChu": "Đảo chiều đóng cửa cao nhất phiên, khối ngoại phiên cuối mua ròng; tổng 5 phiên vẫn âm nên chỉ theo dõi vùng 47,70–49,35.",
-      "doiTrend": false
+      "ghiChu": "Đảo chiều đóng cửa cao nhất phiên nhưng khối ngoại 5 phiên vẫn bán ròng; vùng mua theo dõi 47,70–49,35 khi test giữ giá và cung cạn.",
+      "doiTrend": false,
+      "klTB": 4144230,
+      "gtgdTB": 203.74
     },
     {
       "ma": "BID",
@@ -189,7 +205,9 @@
       "tinhChon": false,
       "hang": 9,
       "ghiChu": "Hồi mạnh trong phiên nhưng sức mạnh tương đối thấp và khối ngoại 5 phiên bán ròng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 4363930,
+      "gtgdTB": 109.44
     },
     {
       "ma": "VIC",
@@ -209,8 +227,10 @@
       ],
       "tinhChon": false,
       "hang": 10,
-      "ghiChu": "Cận đỉnh 52 tuần và giữ trên các đường xu hướng ngắn, nhưng định giá P/E rất cao và khối ngoại 5 phiên vẫn bán ròng mạnh; chỉ theo dõi vùng 240–245, không đuổi giá.",
-      "doiTrend": false
+      "ghiChu": "Cận đỉnh 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá.",
+      "doiTrend": false,
+      "klTB": 1912570,
+      "gtgdTB": 451.66
     },
     {
       "ma": "NVL",
@@ -231,7 +251,9 @@
       "tinhChon": false,
       "hang": 11,
       "ghiChu": "Hồi từ vùng đáy gần, khối ngoại phiên cuối mua ròng nhưng tổng 5 phiên vẫn âm và ROE dưới chuẩn.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 12102410,
+      "gtgdTB": 118.57
     },
     {
       "ma": "VPI",
@@ -252,7 +274,9 @@
       "tinhChon": false,
       "hang": 12,
       "ghiChu": "Sát đỉnh 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 1595800,
+      "gtgdTB": 93.0
     },
     {
       "ma": "VRE",
@@ -273,7 +297,9 @@
       "tinhChon": false,
       "hang": 13,
       "ghiChu": "Hồi theo nhóm bất động sản, định giá vừa; khối ngoại 5 phiên còn bán ròng nên chưa đủ điều kiện theo dõi điểm mua.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 3485390,
+      "gtgdTB": 82.36
     },
     {
       "ma": "DXG",
@@ -294,7 +320,9 @@
       "tinhChon": false,
       "hang": 14,
       "ghiChu": "Còn xa đỉnh 52 tuần, lợi nhuận 4 quý rất thấp khiến P/E cao bất thường; không vào nhóm theo dõi.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 5572700,
+      "gtgdTB": 56.96
     },
     {
       "ma": "TCH",
@@ -315,7 +343,9 @@
       "tinhChon": false,
       "hang": 15,
       "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 6139660,
+      "gtgdTB": 75.84
     },
     {
       "ma": "KDH",
@@ -336,7 +366,9 @@
       "tinhChon": false,
       "hang": 16,
       "ghiChu": "Khối lượng cải thiện và khối ngoại 5 phiên dương nhẹ; ROE còn thấp nên chất lượng chưa đạt chuẩn.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 7779190,
+      "gtgdTB": 106.86
     },
     {
       "ma": "VHM",
@@ -357,7 +389,9 @@
       "tinhChon": false,
       "hang": 17,
       "ghiChu": "Tăng mạnh dẫn dắt ngành, song khối ngoại 5 phiên bán ròng rất lớn và giá đã bứt xa trong một phiên; chờ nền/test lại thay vì mua đuổi.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 8588660,
+      "gtgdTB": 474.8
     },
     {
       "ma": "FPT",
@@ -377,8 +411,10 @@
       ],
       "tinhChon": true,
       "hang": 18,
-      "ghiChu": "⭐ ứng viên tinh chọn · Đổi trend sớm — Khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; sức mạnh tương đối còn thấp, vùng theo dõi 45,00–47,40.",
-      "doiTrend": true
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; RS còn thấp, vùng mua theo dõi 45,00–47,40.",
+      "doiTrend": true,
+      "klTB": 14330570,
+      "gtgdTB": 661.01
     },
     {
       "ma": "CMG",
@@ -399,7 +435,9 @@
       "tinhChon": false,
       "hang": 19,
       "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 1112820,
+      "gtgdTB": 20.77
     },
     {
       "ma": "POW",
@@ -420,7 +458,9 @@
       "tinhChon": false,
       "hang": 20,
       "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 5136130,
+      "gtgdTB": 67.24
     },
     {
       "ma": "MWG",
@@ -440,8 +480,10 @@
       ],
       "tinhChon": true,
       "hang": 21,
-      "ghiChu": "⭐ ứng viên tinh chọn — Vượt nền 67,50–70,00, panel đạt chuẩn; khối ngoại 5 phiên gần trung tính, theo dõi test lại 69,00–70,00.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/test lại 69,00–70,00 rồi mới xét điểm mua.",
+      "doiTrend": false,
+      "klTB": 2962030,
+      "gtgdTB": 203.71
     },
     {
       "ma": "FRT",
@@ -461,8 +503,10 @@
       ],
       "tinhChon": false,
       "hang": 22,
-      "ghiChu": "Sức mạnh giá rất cao và khối ngoại mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; theo dõi test vùng 150–154.",
-      "doiTrend": false
+      "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi test 150–154 và giữ được nền.",
+      "doiTrend": false,
+      "klTB": 520940,
+      "gtgdTB": 79.67
     },
     {
       "ma": "DMX",
@@ -482,8 +526,10 @@
       ],
       "tinhChon": false,
       "hang": 23,
-      "ghiChu": "Panel và khối ngoại 5 phiên đều tốt, nhưng thanh khoản thường ngày mỏng và số giao dịch còn lệch giữa các bảng giá; chỉ theo dõi test 74,70–75,30, chưa tinh chọn.",
-      "doiTrend": false
+      "ghiChu": "Chất lượng và khối ngoại 5 phiên đều tốt, nhưng thanh khoản thường ngày mỏng; vùng mua theo dõi khi test 74,70–75,30, chưa tinh chọn.",
+      "doiTrend": false,
+      "klTB": 257620,
+      "gtgdTB": 19.39
     },
     {
       "ma": "DGW",
@@ -503,8 +549,10 @@
       ],
       "tinhChon": true,
       "hang": 24,
-      "ghiChu": "⭐ ứng viên tinh chọn — Nền 37,50–38,65, panel đạt chuẩn, khối ngoại 5 phiên mua ròng; chờ test giữ nền với khối lượng cạn.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 37,50–38,65, chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng; vùng mua trong nền khi test giữ nền với khối lượng cạn.",
+      "doiTrend": false,
+      "klTB": 828010,
+      "gtgdTB": 31.2
     },
     {
       "ma": "VNM",
@@ -524,8 +572,10 @@
       ],
       "tinhChon": true,
       "hang": 25,
-      "ghiChu": "⭐ ứng viên tinh chọn — Panel đạt chuẩn, khối ngoại 5 phiên mua ròng mạnh; giá quanh vùng 54,00–55,30, cần khối lượng xác nhận đổi trend.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng mạnh; vùng mua theo dõi 54,00–55,30 khi cung cạn và giá giữ nền.",
+      "doiTrend": false,
+      "klTB": 2599660,
+      "gtgdTB": 141.15
     },
     {
       "ma": "NAF",
@@ -545,8 +595,10 @@
       ],
       "tinhChon": true,
       "hang": 26,
-      "ghiChu": "⭐ ứng viên tinh chọn · Đổi trend sớm — Sát đỉnh 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; theo dõi test 51,80–53,10, không đuổi sát đỉnh.",
-      "doiTrend": true
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát đỉnh 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi test 51,80–53,10, không đuổi sát đỉnh.",
+      "doiTrend": true,
+      "klTB": 769770,
+      "gtgdTB": 39.32
     },
     {
       "ma": "BAF",
@@ -567,7 +619,9 @@
       "tinhChon": false,
       "hang": 27,
       "ghiChu": "Cận đỉnh 52 tuần nhưng lợi nhuận 4 quý rất thấp, P/E cực cao và khối ngoại bán ròng; không vào nhóm theo dõi.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 965050,
+      "gtgdTB": 29.55
     },
     {
       "ma": "VPL",
@@ -588,7 +642,9 @@
       "tinhChon": false,
       "hang": 28,
       "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 638530,
+      "gtgdTB": 61.26
     },
     {
       "ma": "TLG",
@@ -608,8 +664,10 @@
       ],
       "tinhChon": true,
       "hang": 29,
-      "ghiChu": "⭐ ứng viên tinh chọn · Đổi trend sớm — Cận đỉnh 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; biến động lớn quanh tin chào mua nên chỉ theo dõi test 56,20–57,00.",
-      "doiTrend": true
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: cận đỉnh 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi test 56,20–57,00, không đuổi khi biến động lớn.",
+      "doiTrend": true,
+      "klTB": 499880,
+      "gtgdTB": 28.08
     },
     {
       "ma": "GMD",
@@ -629,8 +687,10 @@
       ],
       "tinhChon": true,
       "hang": 30,
-      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, panel đạt chuẩn, nền gần 47,35–49,50; theo dõi test trong nền.",
-      "doiTrend": false
+      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn, nền gần 47,35–49,50; vùng mua theo dõi khi test trong nền.",
+      "doiTrend": false,
+      "klTB": 2132560,
+      "gtgdTB": 104.35
     },
     {
       "ma": "VND",
@@ -651,7 +711,9 @@
       "tinhChon": false,
       "hang": 31,
       "ghiChu": "Tăng mạnh phiên cuối cùng ngành, song tổng tiền 5 phiên của ngành chứng khoán vẫn âm; ROE dưới chuẩn và khối ngoại 5 phiên bán ròng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 8819350,
+      "gtgdTB": 118.59
     },
     {
       "ma": "VIX",
@@ -672,7 +734,9 @@
       "tinhChon": false,
       "hang": 32,
       "ghiChu": "Tăng gần trần phiên cuối với thanh khoản bùng nổ, nhưng tổng tiền 5 phiên của ngành chứng khoán vẫn rút ra, ROE thấp và khối ngoại 5 phiên âm; không đuổi nhịp tăng nóng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 27773030,
+      "gtgdTB": 329.91
     },
     {
       "ma": "SHS",
@@ -692,8 +756,10 @@
       ],
       "tinhChon": false,
       "hang": 33,
-      "ghiChu": "Khối ngoại 5 phiên mua ròng và giá bứt mạnh phiên cuối; tuy vậy tiền 5 phiên của ngành chứng khoán vẫn âm và ROE thấp, chỉ theo dõi test lại vùng 11,80–12,50, không đuổi.",
-      "doiTrend": false
+      "ghiChu": "Khối ngoại 5 phiên mua ròng và giá bứt mạnh phiên cuối, nhưng tiền 5 phiên của ngành chứng khoán vẫn âm và ROE thấp; đợi pullback/test lại vùng 11,80–12,50, không đuổi.",
+      "doiTrend": false,
+      "klTB": 6948627,
+      "gtgdTB": 85.77
     },
     {
       "ma": "MBS",
@@ -714,7 +780,9 @@
       "tinhChon": false,
       "hang": 34,
       "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành chứng khoán, nhưng tiền 5 phiên của ngành chưa quay lại; ROE chưa đạt chuẩn và khối ngoại 5 phiên còn âm nhẹ.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 2324474,
+      "gtgdTB": 34.19
     },
     {
       "ma": "HPG",
@@ -734,8 +802,10 @@
       ],
       "tinhChon": false,
       "hang": 35,
-      "ghiChu": "Khối ngoại 5 phiên mua ròng, panel đạt chuẩn và giá chạm mốc tâm lý 20,00; tuy vậy tiền 5 phiên của ngành thép vẫn âm nên cần test giữ mốc này, chưa tinh chọn vì nền còn thấp.",
-      "doiTrend": false
+      "ghiChu": "Khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn và giá chạm mốc 20,00, nhưng tiền 5 phiên của ngành thép vẫn âm; vùng mua theo dõi khi test giữ mốc 20,00, chưa tinh chọn vì nền còn thấp.",
+      "doiTrend": false,
+      "klTB": 16562070,
+      "gtgdTB": 330.44
     },
     {
       "ma": "HNM",
@@ -756,7 +826,9 @@
       "tinhChon": false,
       "hang": 36,
       "ghiChu": "Cận đỉnh nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 430982,
+      "gtgdTB": 3.71
     },
     {
       "ma": "BCM",
@@ -777,7 +849,9 @@
       "tinhChon": false,
       "hang": 37,
       "ghiChu": "Hồi cùng ngành nhưng ROE dưới chuẩn và khối ngoại 5 phiên bán ròng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 436100,
+      "gtgdTB": 14.22
     },
     {
       "ma": "VCI",
@@ -798,7 +872,9 @@
       "tinhChon": false,
       "hang": 38,
       "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành, nhưng tiền 5 phiên của ngành chứng khoán vẫn rút ra; ROE dưới chuẩn, khối ngoại 5 phiên bán ròng.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 8114650,
+      "gtgdTB": 147.71
     },
     {
       "ma": "SSI",
@@ -819,7 +895,9 @@
       "tinhChon": false,
       "hang": 39,
       "ghiChu": "Chứng khoán bật mạnh phiên cuối nhưng tổng tiền 5 phiên của ngành vẫn rút ra; riêng mã này khối ngoại 5 phiên còn bán ròng và ROE dưới chuẩn.",
-      "doiTrend": false
+      "doiTrend": false,
+      "klTB": 16440800,
+      "gtgdTB": 308.11
     }
   ]
 }
