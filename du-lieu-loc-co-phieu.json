@@ -20,10 +20,13 @@
       ],
       "tinhChon": false,
       "hang": 1,
-      "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi.",
+      "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi. Giá hiện tại đã tăng 30,90% so với đáy đổi trend 11,84 ngày 26/08/2026.",
       "doiTrend": false,
       "klTB": 10233670,
-      "gtgdTB": 153.84
+      "gtgdTB": 153.84,
+      "dayDoiTrendGia": 11.84,
+      "dayDoiTrendNgay": "26/08/2026",
+      "tangTuDayDoiTrend": 30.9
     },
     {
       "ma": "MBB",
@@ -43,10 +46,13 @@
       ],
       "tinhChon": true,
       "hang": 2,
-      "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản lớn, khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi 18,20–18,50 khi cung cạn.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản lớn, khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi 18,20–18,50 khi cung cạn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 11895420,
-      "gtgdTB": 218.55
+      "gtgdTB": 218.55,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "CTG",
@@ -66,10 +72,13 @@
       ],
       "tinhChon": true,
       "hang": 3,
-      "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 29,65–30,10 còn giữ, chất lượng đạt chuẩn; vùng mua trong nền khi test cạn cung, khối ngoại phiên cuối bán ròng nên không mua đuổi.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 29,65–30,10 còn giữ, chất lượng đạt chuẩn; vùng mua trong nền khi test cạn cung, khối ngoại phiên cuối bán ròng nên không mua đuổi. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 4745940,
-      "gtgdTB": 141.92
+      "gtgdTB": 141.92,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "KLB",
@@ -89,10 +98,13 @@
       ],
       "tinhChon": false,
       "hang": 4,
-      "ghiChu": "Vượt đỉnh 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/test sâu quanh 16,50, tuyệt đối không đuổi trần.",
+      "ghiChu": "Vượt đỉnh 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/test sâu quanh 16,50, tuyệt đối không đuổi trần. Giá hiện tại đã tăng 84,80% so với đáy đổi trend 10,20 ngày 23/11/2026.",
       "doiTrend": false,
       "klTB": 2266640,
-      "gtgdTB": 32.51
+      "gtgdTB": 32.51,
+      "dayDoiTrendGia": 10.2,
+      "dayDoiTrendNgay": "23/11/2026",
+      "tangTuDayDoiTrend": 84.8
     },
     {
       "ma": "TCB",
@@ -112,10 +124,13 @@
       ],
       "tinhChon": true,
       "hang": 5,
-      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 20,50–21,05 và cung cạn.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 20,50–21,05 và cung cạn. Giá hiện tại đã tăng 7,10% so với đáy đổi trend 19,65 ngày 26/11/2026.",
       "doiTrend": false,
       "klTB": 14734820,
-      "gtgdTB": 308.18
+      "gtgdTB": 308.18,
+      "dayDoiTrendGia": 19.65,
+      "dayDoiTrendNgay": "26/11/2026",
+      "tangTuDayDoiTrend": 7.1
     },
     {
       "ma": "ACB",
@@ -135,10 +150,13 @@
       ],
       "tinhChon": false,
       "hang": 6,
-      "ghiChu": "Panel đạt chuẩn và khối ngoại 5 phiên dương nhẹ, nhưng giá đứng yên, yếu hơn nhóm ngân hàng trong phiên tăng.",
+      "ghiChu": "Panel đạt chuẩn và khối ngoại 5 phiên dương nhẹ, nhưng giá đứng yên, yếu hơn nhóm ngân hàng trong phiên tăng. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 7015360,
-      "gtgdTB": 140.06
+      "gtgdTB": 140.06,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VPB",
@@ -158,10 +176,13 @@
       ],
       "tinhChon": true,
       "hang": 7,
-      "ghiChu": "⭐ ứng viên tinh chọn — Đóng cửa cao nhất phiên, khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 19,70–20,20.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Đóng cửa cao nhất phiên, khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 19,70–20,20. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 13383240,
-      "gtgdTB": 269.66
+      "gtgdTB": 269.66,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VCB",
@@ -181,10 +202,13 @@
       ],
       "tinhChon": false,
       "hang": 8,
-      "ghiChu": "Đảo chiều đóng cửa cao nhất phiên nhưng khối ngoại 5 phiên vẫn bán ròng; vùng mua theo dõi 47,70–49,35 khi test giữ giá và cung cạn.",
+      "ghiChu": "Đảo chiều đóng cửa cao nhất phiên nhưng khối ngoại 5 phiên vẫn bán ròng; vùng mua theo dõi 47,70–49,35 khi test giữ giá và cung cạn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 4144230,
-      "gtgdTB": 203.74
+      "gtgdTB": 203.74,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "BID",
@@ -204,10 +228,13 @@
       ],
       "tinhChon": false,
       "hang": 9,
-      "ghiChu": "Hồi mạnh trong phiên nhưng sức mạnh tương đối thấp và khối ngoại 5 phiên bán ròng.",
+      "ghiChu": "Hồi mạnh trong phiên nhưng sức mạnh tương đối thấp và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 4363930,
-      "gtgdTB": 109.44
+      "gtgdTB": 109.44,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VIC",
@@ -227,10 +254,13 @@
       ],
       "tinhChon": false,
       "hang": 10,
-      "ghiChu": "Cận đỉnh 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá.",
+      "ghiChu": "Cận đỉnh 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá. Giá hiện tại đã tăng 23,70% so với đáy đổi trend 198,00 ngày 17/08/2026.",
       "doiTrend": false,
       "klTB": 1912570,
-      "gtgdTB": 451.66
+      "gtgdTB": 451.66,
+      "dayDoiTrendGia": 198.0,
+      "dayDoiTrendNgay": "17/08/2026",
+      "tangTuDayDoiTrend": 23.7
     },
     {
       "ma": "NVL",
@@ -250,10 +280,13 @@
       ],
       "tinhChon": false,
       "hang": 11,
-      "ghiChu": "Hồi từ vùng đáy gần, khối ngoại phiên cuối mua ròng nhưng tổng 5 phiên vẫn âm và ROE dưới chuẩn.",
+      "ghiChu": "Hồi từ vùng đáy gần, khối ngoại phiên cuối mua ròng nhưng tổng 5 phiên vẫn âm và ROE dưới chuẩn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 12102410,
-      "gtgdTB": 118.57
+      "gtgdTB": 118.57,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VPI",
@@ -273,10 +306,13 @@
       ],
       "tinhChon": false,
       "hang": 12,
-      "ghiChu": "Sát đỉnh 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua.",
+      "ghiChu": "Sát đỉnh 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua. Giá hiện tại đã tăng 41,80% so với đáy đổi trend 43,73 ngày 16/10/2026.",
       "doiTrend": false,
       "klTB": 1595800,
-      "gtgdTB": 93.0
+      "gtgdTB": 93.0,
+      "dayDoiTrendGia": 43.73,
+      "dayDoiTrendNgay": "16/10/2026",
+      "tangTuDayDoiTrend": 41.8
     },
     {
       "ma": "VRE",
@@ -296,10 +332,13 @@
       ],
       "tinhChon": false,
       "hang": 13,
-      "ghiChu": "Hồi theo nhóm bất động sản, định giá vừa; khối ngoại 5 phiên còn bán ròng nên chưa đủ điều kiện theo dõi điểm mua.",
+      "ghiChu": "Hồi theo nhóm bất động sản, định giá vừa; khối ngoại 5 phiên còn bán ròng nên chưa đủ điều kiện theo dõi điểm mua. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 3485390,
-      "gtgdTB": 82.36
+      "gtgdTB": 82.36,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "DXG",
@@ -319,10 +358,13 @@
       ],
       "tinhChon": false,
       "hang": 14,
-      "ghiChu": "Còn xa đỉnh 52 tuần, lợi nhuận 4 quý rất thấp khiến P/E cao bất thường; không vào nhóm theo dõi.",
+      "ghiChu": "Còn xa đỉnh 52 tuần, lợi nhuận 4 quý rất thấp khiến P/E cao bất thường; không vào nhóm theo dõi. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 5572700,
-      "gtgdTB": 56.96
+      "gtgdTB": 56.96,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "TCH",
@@ -342,10 +384,13 @@
       ],
       "tinhChon": false,
       "hang": 15,
-      "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ.",
+      "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ. Giá hiện tại đã tăng 22,00% so với đáy đổi trend 10,00 ngày 27/07/2026.",
       "doiTrend": false,
       "klTB": 6139660,
-      "gtgdTB": 75.84
+      "gtgdTB": 75.84,
+      "dayDoiTrendGia": 10.0,
+      "dayDoiTrendNgay": "27/07/2026",
+      "tangTuDayDoiTrend": 22.0
     },
     {
       "ma": "KDH",
@@ -365,10 +410,13 @@
       ],
       "tinhChon": false,
       "hang": 16,
-      "ghiChu": "Khối lượng cải thiện và khối ngoại 5 phiên dương nhẹ; ROE còn thấp nên chất lượng chưa đạt chuẩn.",
+      "ghiChu": "Khối lượng cải thiện và khối ngoại 5 phiên dương nhẹ; ROE còn thấp nên chất lượng chưa đạt chuẩn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 7779190,
-      "gtgdTB": 106.86
+      "gtgdTB": 106.86,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VHM",
@@ -388,10 +436,13 @@
       ],
       "tinhChon": false,
       "hang": 17,
-      "ghiChu": "Tăng mạnh dẫn dắt ngành, song khối ngoại 5 phiên bán ròng rất lớn và giá đã bứt xa trong một phiên; chờ nền/test lại thay vì mua đuổi.",
+      "ghiChu": "Tăng mạnh dẫn dắt ngành, song khối ngoại 5 phiên bán ròng rất lớn và giá đã bứt xa trong một phiên; chờ nền/test lại thay vì mua đuổi. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 8588660,
-      "gtgdTB": 474.8
+      "gtgdTB": 474.8,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "FPT",
@@ -411,10 +462,13 @@
       ],
       "tinhChon": true,
       "hang": 18,
-      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; RS còn thấp, vùng mua theo dõi 45,00–47,40.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; RS còn thấp, vùng mua theo dõi 45,00–47,40. Giá hiện tại đã tăng 9,00% so với đáy đổi trend 43,50 ngày 26/11/2026.",
       "doiTrend": true,
       "klTB": 14330570,
-      "gtgdTB": 661.01
+      "gtgdTB": 661.01,
+      "dayDoiTrendGia": 43.5,
+      "dayDoiTrendNgay": "26/11/2026",
+      "tangTuDayDoiTrend": 9.0
     },
     {
       "ma": "CMG",
@@ -434,10 +488,13 @@
       ],
       "tinhChon": false,
       "hang": 19,
-      "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại.",
+      "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại. Giá hiện tại đã tăng 22,30% so với đáy đổi trend 15,90 ngày 26/11/2026.",
       "doiTrend": false,
       "klTB": 1112820,
-      "gtgdTB": 20.77
+      "gtgdTB": 20.77,
+      "dayDoiTrendGia": 15.9,
+      "dayDoiTrendNgay": "26/11/2026",
+      "tangTuDayDoiTrend": 22.3
     },
     {
       "ma": "POW",
@@ -457,10 +514,13 @@
       ],
       "tinhChon": false,
       "hang": 20,
-      "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm.",
+      "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm. Giá hiện tại đã tăng 8,30% so với đáy đổi trend 12,00 ngày 03/11/2026.",
       "doiTrend": false,
       "klTB": 5136130,
-      "gtgdTB": 67.24
+      "gtgdTB": 67.24,
+      "dayDoiTrendGia": 12.0,
+      "dayDoiTrendNgay": "03/11/2026",
+      "tangTuDayDoiTrend": 8.3
     },
     {
       "ma": "MWG",
@@ -480,10 +540,13 @@
       ],
       "tinhChon": true,
       "hang": 21,
-      "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/test lại 69,00–70,00 rồi mới xét điểm mua.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/test lại 69,00–70,00 rồi mới xét điểm mua. Giá hiện tại đã tăng 5,70% so với đáy đổi trend 67,00 ngày 26/11/2026.",
       "doiTrend": false,
       "klTB": 2962030,
-      "gtgdTB": 203.71
+      "gtgdTB": 203.71,
+      "dayDoiTrendGia": 67.0,
+      "dayDoiTrendNgay": "26/11/2026",
+      "tangTuDayDoiTrend": 5.7
     },
     {
       "ma": "FRT",
@@ -503,10 +566,13 @@
       ],
       "tinhChon": false,
       "hang": 22,
-      "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi test 150–154 và giữ được nền.",
+      "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi test 150–154 và giữ được nền. Giá hiện tại đã tăng 46,70% so với đáy đổi trend 105,00 ngày 22/07/2026.",
       "doiTrend": false,
       "klTB": 520940,
-      "gtgdTB": 79.67
+      "gtgdTB": 79.67,
+      "dayDoiTrendGia": 105.0,
+      "dayDoiTrendNgay": "22/07/2026",
+      "tangTuDayDoiTrend": 46.7
     },
     {
       "ma": "DMX",
@@ -526,10 +592,13 @@
       ],
       "tinhChon": false,
       "hang": 23,
-      "ghiChu": "Chất lượng và khối ngoại 5 phiên đều tốt, nhưng thanh khoản thường ngày mỏng; vùng mua theo dõi khi test 74,70–75,30, chưa tinh chọn.",
+      "ghiChu": "Chất lượng và khối ngoại 5 phiên đều tốt, nhưng thanh khoản thường ngày mỏng; vùng mua theo dõi khi test 74,70–75,30, chưa tinh chọn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 257620,
-      "gtgdTB": 19.39
+      "gtgdTB": 19.39,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "DGW",
@@ -549,10 +618,13 @@
       ],
       "tinhChon": true,
       "hang": 24,
-      "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 37,50–38,65, chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng; vùng mua trong nền khi test giữ nền với khối lượng cạn.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 37,50–38,65, chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng; vùng mua trong nền khi test giữ nền với khối lượng cạn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 828010,
-      "gtgdTB": 31.2
+      "gtgdTB": 31.2,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VNM",
@@ -572,10 +644,13 @@
       ],
       "tinhChon": true,
       "hang": 25,
-      "ghiChu": "⭐ ứng viên tinh chọn — Chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng mạnh; vùng mua theo dõi 54,00–55,30 khi cung cạn và giá giữ nền.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng mạnh; vùng mua theo dõi 54,00–55,30 khi cung cạn và giá giữ nền. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 2599660,
-      "gtgdTB": 141.15
+      "gtgdTB": 141.15,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "NAF",
@@ -595,10 +670,13 @@
       ],
       "tinhChon": true,
       "hang": 26,
-      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát đỉnh 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi test 51,80–53,10, không đuổi sát đỉnh.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát đỉnh 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi test 51,80–53,10, không đuổi sát đỉnh. Giá hiện tại đã tăng 10,90% so với đáy đổi trend 47,90 ngày 13/10/2026.",
       "doiTrend": true,
       "klTB": 769770,
-      "gtgdTB": 39.32
+      "gtgdTB": 39.32,
+      "dayDoiTrendGia": 47.9,
+      "dayDoiTrendNgay": "13/10/2026",
+      "tangTuDayDoiTrend": 10.9
     },
     {
       "ma": "BAF",
@@ -618,10 +696,13 @@
       ],
       "tinhChon": false,
       "hang": 27,
-      "ghiChu": "Cận đỉnh 52 tuần nhưng lợi nhuận 4 quý rất thấp, P/E cực cao và khối ngoại bán ròng; không vào nhóm theo dõi.",
+      "ghiChu": "Cận đỉnh 52 tuần nhưng lợi nhuận 4 quý rất thấp, P/E cực cao và khối ngoại bán ròng; không vào nhóm theo dõi. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 965050,
-      "gtgdTB": 29.55
+      "gtgdTB": 29.55,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VPL",
@@ -641,10 +722,13 @@
       ],
       "tinhChon": false,
       "hang": 28,
-      "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng.",
+      "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng. Giá hiện tại đã tăng 38,60% so với đáy đổi trend 73,50 ngày 22/07/2026.",
       "doiTrend": false,
       "klTB": 638530,
-      "gtgdTB": 61.26
+      "gtgdTB": 61.26,
+      "dayDoiTrendGia": 73.5,
+      "dayDoiTrendNgay": "22/07/2026",
+      "tangTuDayDoiTrend": 38.6
     },
     {
       "ma": "TLG",
@@ -664,10 +748,13 @@
       ],
       "tinhChon": true,
       "hang": 29,
-      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: cận đỉnh 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi test 56,20–57,00, không đuổi khi biến động lớn.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: cận đỉnh 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi test 56,20–57,00, không đuổi khi biến động lớn. Giá hiện tại đã tăng 24,30% so với đáy đổi trend 45,85 ngày 22/07/2026.",
       "doiTrend": true,
       "klTB": 499880,
-      "gtgdTB": 28.08
+      "gtgdTB": 28.08,
+      "dayDoiTrendGia": 45.85,
+      "dayDoiTrendNgay": "22/07/2026",
+      "tangTuDayDoiTrend": 24.3
     },
     {
       "ma": "GMD",
@@ -687,10 +774,13 @@
       ],
       "tinhChon": true,
       "hang": 30,
-      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn, nền gần 47,35–49,50; vùng mua theo dõi khi test trong nền.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn, nền gần 47,35–49,50; vùng mua theo dõi khi test trong nền. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 2132560,
-      "gtgdTB": 104.35
+      "gtgdTB": 104.35,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VND",
@@ -710,10 +800,13 @@
       ],
       "tinhChon": false,
       "hang": 31,
-      "ghiChu": "Tăng mạnh phiên cuối cùng ngành, song tổng tiền 5 phiên của ngành chứng khoán vẫn âm; ROE dưới chuẩn và khối ngoại 5 phiên bán ròng.",
+      "ghiChu": "Tăng mạnh phiên cuối cùng ngành, song tổng tiền 5 phiên của ngành chứng khoán vẫn âm; ROE dưới chuẩn và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 8819350,
-      "gtgdTB": 118.59
+      "gtgdTB": 118.59,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VIX",
@@ -733,10 +826,13 @@
       ],
       "tinhChon": false,
       "hang": 32,
-      "ghiChu": "Tăng gần trần phiên cuối với thanh khoản bùng nổ, nhưng tổng tiền 5 phiên của ngành chứng khoán vẫn rút ra, ROE thấp và khối ngoại 5 phiên âm; không đuổi nhịp tăng nóng.",
+      "ghiChu": "Tăng gần trần phiên cuối với thanh khoản bùng nổ, nhưng tổng tiền 5 phiên của ngành chứng khoán vẫn rút ra, ROE thấp và khối ngoại 5 phiên âm; không đuổi nhịp tăng nóng. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 27773030,
-      "gtgdTB": 329.91
+      "gtgdTB": 329.91,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "SHS",
@@ -756,10 +852,13 @@
       ],
       "tinhChon": false,
       "hang": 33,
-      "ghiChu": "Khối ngoại 5 phiên mua ròng và giá bứt mạnh phiên cuối, nhưng tiền 5 phiên của ngành chứng khoán vẫn âm và ROE thấp; đợi pullback/test lại vùng 11,80–12,50, không đuổi.",
+      "ghiChu": "Khối ngoại 5 phiên mua ròng và giá bứt mạnh phiên cuối, nhưng tiền 5 phiên của ngành chứng khoán vẫn âm và ROE thấp; đợi pullback/test lại vùng 11,80–12,50, không đuổi. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 6948627,
-      "gtgdTB": 85.77
+      "gtgdTB": 85.77,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "MBS",
@@ -779,10 +878,13 @@
       ],
       "tinhChon": false,
       "hang": 34,
-      "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành chứng khoán, nhưng tiền 5 phiên của ngành chưa quay lại; ROE chưa đạt chuẩn và khối ngoại 5 phiên còn âm nhẹ.",
+      "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành chứng khoán, nhưng tiền 5 phiên của ngành chưa quay lại; ROE chưa đạt chuẩn và khối ngoại 5 phiên còn âm nhẹ. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 2324474,
-      "gtgdTB": 34.19
+      "gtgdTB": 34.19,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "HPG",
@@ -802,10 +904,13 @@
       ],
       "tinhChon": false,
       "hang": 35,
-      "ghiChu": "Khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn và giá chạm mốc 20,00, nhưng tiền 5 phiên của ngành thép vẫn âm; vùng mua theo dõi khi test giữ mốc 20,00, chưa tinh chọn vì nền còn thấp.",
+      "ghiChu": "Khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn và giá chạm mốc 20,00, nhưng tiền 5 phiên của ngành thép vẫn âm; vùng mua theo dõi khi test giữ mốc 20,00, chưa tinh chọn vì nền còn thấp. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 16562070,
-      "gtgdTB": 330.44
+      "gtgdTB": 330.44,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "HNM",
@@ -825,10 +930,13 @@
       ],
       "tinhChon": false,
       "hang": 36,
-      "ghiChu": "Cận đỉnh nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy.",
+      "ghiChu": "Cận đỉnh nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy. Giá hiện tại đã tăng 24,70% so với đáy đổi trend 7,22 ngày 08/10/2026.",
       "doiTrend": false,
       "klTB": 430982,
-      "gtgdTB": 3.71
+      "gtgdTB": 3.71,
+      "dayDoiTrendGia": 7.22,
+      "dayDoiTrendNgay": "08/10/2026",
+      "tangTuDayDoiTrend": 24.7
     },
     {
       "ma": "BCM",
@@ -848,10 +956,13 @@
       ],
       "tinhChon": false,
       "hang": 37,
-      "ghiChu": "Hồi cùng ngành nhưng ROE dưới chuẩn và khối ngoại 5 phiên bán ròng.",
+      "ghiChu": "Hồi cùng ngành nhưng ROE dưới chuẩn và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 436100,
-      "gtgdTB": 14.22
+      "gtgdTB": 14.22,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "VCI",
@@ -871,10 +982,13 @@
       ],
       "tinhChon": false,
       "hang": 38,
-      "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành, nhưng tiền 5 phiên của ngành chứng khoán vẫn rút ra; ROE dưới chuẩn, khối ngoại 5 phiên bán ròng.",
+      "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành, nhưng tiền 5 phiên của ngành chứng khoán vẫn rút ra; ROE dưới chuẩn, khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 8114650,
-      "gtgdTB": 147.71
+      "gtgdTB": 147.71,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     },
     {
       "ma": "SSI",
@@ -894,10 +1008,13 @@
       ],
       "tinhChon": false,
       "hang": 39,
-      "ghiChu": "Chứng khoán bật mạnh phiên cuối nhưng tổng tiền 5 phiên của ngành vẫn rút ra; riêng mã này khối ngoại 5 phiên còn bán ròng và ROE dưới chuẩn.",
+      "ghiChu": "Chứng khoán bật mạnh phiên cuối nhưng tổng tiền 5 phiên của ngành vẫn rút ra; riêng mã này khối ngoại 5 phiên còn bán ròng và ROE dưới chuẩn. Mã này chưa đổi trend, nên chưa tính mức tăng từ đáy đổi trend.",
       "doiTrend": false,
       "klTB": 16440800,
-      "gtgdTB": 308.11
+      "gtgdTB": 308.11,
+      "dayDoiTrendGia": null,
+      "dayDoiTrendNgay": null,
+      "tangTuDayDoiTrend": null
     }
   ]
 }
