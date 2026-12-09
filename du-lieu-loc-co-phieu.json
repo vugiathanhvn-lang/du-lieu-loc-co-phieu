@@ -20,7 +20,7 @@
    ],
    "tinhChon": false,
    "hang": 1,
-   "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi. Giá hiện tại đã tăng 30,9% so với đáy đổi trend 11,84 ngày 26/08/2026. Pha Wyckoff: khung tuần đang đẩy giá, giá rời nền đi lên và ở vùng cao nhất 52 tuần; khung tháng cũng đang đẩy giá trong chu kỳ lớn.",
+   "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi. Giá hiện tại đã tăng 30,9% so với đáy đổi trend 11,84 ngày 26/08/2026. Xu hướng: khung tuần đang tăng mạnh, giá rời nền đi lên và ở vùng cao nhất 52 tuần; khung tháng cũng đang tăng mạnh trong chu kỳ lớn.",
    "doiTrend": false,
    "klTB": 10233670,
    "gtgdTB": 153.84,
@@ -34,7 +34,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Đẩy giá giai đoạn E",
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "đang tăng mạnh",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "MBB",
@@ -54,7 +56,7 @@
    ],
    "tinhChon": true,
    "hang": 2,
-   "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản lớn, khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi 18,20–18,50 khi cung cạn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần vẫn trong pha giảm giá, giá dưới đường trung bình 30 tuần và mới chững lại quanh 18,20–18,50; khung tháng cũng đang giảm giá.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản lớn, khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi 18,20–18,50 khi cung cạn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần vẫn đang giảm, chưa nên vội, giá dưới đường trung bình 30 tuần và mới chững lại quanh 18,20–18,50; khung tháng cũng đang giảm, chưa nên vội.",
    "doiTrend": false,
    "klTB": 11895420,
    "gtgdTB": 218.55,
@@ -68,7 +70,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "CTG",
@@ -88,7 +92,7 @@
    ],
    "tinhChon": true,
    "hang": 3,
-   "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 29,65–30,10 còn giữ, chất lượng đạt chuẩn; vùng mua trong nền khi test cạn cung, khối ngoại phiên cuối bán ròng nên không mua đuổi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần đang tích lũy trong nền ngang 29,50–31,85 sau nhịp giảm, chưa phá biên trên nền; khung tháng chưa xác định pha rõ vì mới đi ngang sau giảm dài.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 29,65–30,10 còn giữ, chất lượng đạt chuẩn; vùng mua trong nền khi giá kiểm tra lại nền và cung cạn, khối ngoại phiên cuối bán ròng nên không mua đuổi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần đang tích lũy trong nền ngang 29,50–31,85 sau nhịp giảm, chưa vượt biên trên của nền; khung tháng chưa rõ xu hướng vì mới đi ngang sau giảm dài.",
    "doiTrend": false,
    "klTB": 4745940,
    "gtgdTB": 141.92,
@@ -102,7 +106,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn B",
-   "phaWyckoffThang": null
+   "phaWyckoffThang": null,
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "chưa rõ xu hướng"
   },
   {
    "ma": "KLB",
@@ -122,7 +128,7 @@
    ],
    "tinhChon": false,
    "hang": 4,
-   "ghiChu": "Vượt vùng cao nhất 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/test sâu quanh 16,50, tuyệt đối không đuổi trần. Giá hiện tại đã tăng 84,8% so với đáy đổi trend 10,20 ngày 23/11/2026. Pha Wyckoff: khung tuần đẩy giá rất mạnh, giá rời nền 10,20–11,00 với khối lượng bùng nổ; khung tháng cũng vào pha đẩy giá, giá đã chạy xa nền nên càng phải đợi pullback.",
+   "ghiChu": "Vượt vùng cao nhất 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/kiểm tra sâu quanh 16,50, tuyệt đối không đuổi trần. Giá hiện tại đã tăng 84,8% so với đáy đổi trend 10,20 ngày 23/11/2026. Xu hướng: khung tuần đang tăng mạnh, giá rời nền 10,20–11,00 với khối lượng bùng nổ; khung tháng cũng đang tăng mạnh, giá đã chạy xa nền nên càng phải đợi pullback.",
    "doiTrend": false,
    "klTB": 2266640,
    "gtgdTB": 32.51,
@@ -136,7 +142,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Đẩy giá giai đoạn E",
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "đang tăng mạnh",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "TCB",
@@ -156,7 +164,7 @@
    ],
    "tinhChon": true,
    "hang": 5,
-   "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 20,50–21,05 và cung cạn. Giá hiện tại đã tăng 7,1% so với đáy đổi trend 19,65 ngày 26/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Pha Wyckoff: khung tuần tích lũy giai đoạn D, giá hồi từ đáy 19,65 và đang hướng biên trên nền 22,80; khung tháng vẫn trong vùng tích lũy ngang.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi giá kiểm tra lại 20,50–21,05 và cung cạn. Giá hiện tại đã tăng 7,1% so với đáy đổi trend 19,65 ngày 26/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng, giá hồi từ đáy 19,65 và đang hướng tới biên trên của nền 22,80; khung tháng vẫn trong vùng tích lũy ngang.",
    "doiTrend": false,
    "klTB": 14734820,
    "gtgdTB": 308.18,
@@ -170,7 +178,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": "Tích lũy"
+   "phaWyckoffThang": "Tích lũy",
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "đang tích lũy, chờ tín hiệu tăng"
   },
   {
    "ma": "ACB",
@@ -190,7 +200,7 @@
    ],
    "tinhChon": false,
    "hang": 6,
-   "ghiChu": "Panel đạt chuẩn và khối ngoại 5 phiên dương nhẹ, nhưng giá đứng yên, yếu hơn nhóm ngân hàng trong phiên tăng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần còn trong pha giảm giá, mới chững quanh 19,55–20,00; khung tháng đi ngang trong vùng tích lũy dài 19,60–22,65.",
+   "ghiChu": "Chất lượng doanh nghiệp đạt chuẩn và khối ngoại 5 phiên dương nhẹ, nhưng giá đứng yên, yếu hơn nhóm ngân hàng trong phiên tăng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần còn đang giảm, chưa nên vội, mới chững quanh 19,55–20,00; khung tháng đi ngang trong vùng tích lũy dài 19,60–22,65.",
    "doiTrend": false,
    "klTB": 7015360,
    "gtgdTB": 140.06,
@@ -204,7 +214,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Tích lũy"
+   "phaWyckoffThang": "Tích lũy",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang tích lũy, chờ tín hiệu tăng"
   },
   {
    "ma": "VPB",
@@ -224,7 +236,7 @@
    ],
    "tinhChon": true,
    "hang": 7,
-   "ghiChu": "⭐ ứng viên tinh chọn — Đóng cửa cao nhất phiên, khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 19,70–20,20. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần giảm giá sau khi rời vùng cao 24,50, chưa tạo nền; khung tháng cũng chuyển sang giảm giá.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Đóng cửa cao nhất phiên, khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn; vùng mua theo dõi khi giá kiểm tra lại 19,70–20,20. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần đang giảm, chưa nên vội sau khi rời vùng cao 24,50, chưa tạo nền; khung tháng cũng chuyển sang xu hướng giảm.",
    "doiTrend": false,
    "klTB": 13383240,
    "gtgdTB": 269.66,
@@ -238,7 +250,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VCB",
@@ -258,7 +272,7 @@
    ],
    "tinhChon": false,
    "hang": 8,
-   "ghiChu": "Đảo chiều đóng cửa cao nhất phiên nhưng khối ngoại 5 phiên vẫn bán ròng; vùng mua theo dõi 47,70–49,35 khi test giữ giá và cung cạn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, giá còn dưới các đường trung bình dài và chưa tạo nền.",
+   "ghiChu": "Đảo chiều đóng cửa cao nhất phiên nhưng khối ngoại 5 phiên vẫn bán ròng; vùng mua theo dõi 47,70–49,35 khi giá kiểm tra lại và giữ được giá và cung cạn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, giá còn dưới các đường trung bình dài và chưa tạo nền.",
    "doiTrend": false,
    "klTB": 4144230,
    "gtgdTB": 203.74,
@@ -272,7 +286,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "BID",
@@ -292,7 +308,7 @@
    ],
    "tinhChon": false,
    "hang": 9,
-   "ghiChu": "Hồi mạnh trong phiên nhưng sức mạnh tương đối thấp và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, giá còn dưới các đường trung bình dài và chưa tạo nền.",
+   "ghiChu": "Hồi mạnh trong phiên nhưng sức mạnh tương đối thấp và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, giá còn dưới các đường trung bình dài và chưa tạo nền.",
    "doiTrend": false,
    "klTB": 4363930,
    "gtgdTB": 109.44,
@@ -306,7 +322,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VIC",
@@ -326,7 +344,7 @@
    ],
    "tinhChon": false,
    "hang": 10,
-   "ghiChu": "Gần vùng cao nhất 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá. Giá hiện tại đã tăng 23,7% so với đáy đổi trend 198,00 ngày 17/08/2026. Pha Wyckoff: khung tuần chưa xác định pha, giá đi ngang vùng cao 215–245 sau nhịp đẩy giá dài, chưa rõ tái tích lũy hay phân phối; khung tháng vẫn trong pha đẩy giá của chu kỳ lớn.",
+   "ghiChu": "Gần vùng cao nhất 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá. Giá hiện tại đã tăng 23,7% so với đáy đổi trend 198,00 ngày 17/08/2026. Xu hướng: khung tuần chưa rõ xu hướng, giá đi ngang vùng cao 215–245 sau nhịp tăng dài, chưa rõ đang tích lũy lại hay phân phối (bán ra ở vùng cao); khung tháng vẫn đang tăng mạnh trong chu kỳ lớn.",
    "doiTrend": false,
    "klTB": 1912570,
    "gtgdTB": 451.66,
@@ -340,7 +358,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": null,
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "chưa rõ xu hướng",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "NVL",
@@ -360,7 +380,7 @@
    ],
    "tinhChon": false,
    "hang": 11,
-   "ghiChu": "Hồi từ vùng đáy gần, khối ngoại phiên cuối mua ròng nhưng tổng 5 phiên vẫn âm và ROE dưới chuẩn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, nhịp hồi hiện tại mới là hồi kỹ thuật quanh vùng đáy gần.",
+   "ghiChu": "Hồi từ vùng đáy gần, khối ngoại phiên cuối mua ròng nhưng tổng 5 phiên vẫn âm và ROE dưới chuẩn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, nhịp hồi hiện tại mới là hồi ngắn hạn quanh vùng đáy gần.",
    "doiTrend": false,
    "klTB": 12102410,
    "gtgdTB": 118.57,
@@ -374,7 +394,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VPI",
@@ -394,7 +416,7 @@
    ],
    "tinhChon": false,
    "hang": 12,
-   "ghiChu": "Sát vùng cao nhất 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua. Giá hiện tại đã tăng 41,8% so với đáy đổi trend 43,73 ngày 16/10/2026. Pha Wyckoff: khung tuần đẩy giá, giá hồi mạnh từ 43,73 lên vùng cao nhất 52 tuần; khung tháng cũng đang đẩy giá.",
+   "ghiChu": "Sát vùng cao nhất 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua. Giá hiện tại đã tăng 41,8% so với đáy đổi trend 43,73 ngày 16/10/2026. Xu hướng: khung tuần đang tăng mạnh, giá hồi mạnh từ 43,73 lên vùng cao nhất 52 tuần; khung tháng cũng đang tăng mạnh.",
    "doiTrend": false,
    "klTB": 1595800,
    "gtgdTB": 93.0,
@@ -408,7 +430,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Đẩy giá giai đoạn E",
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "đang tăng mạnh",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "VRE",
@@ -428,7 +452,7 @@
    ],
    "tinhChon": false,
    "hang": 13,
-   "ghiChu": "Hồi theo nhóm bất động sản, định giá vừa; khối ngoại 5 phiên còn bán ròng nên chưa đủ điều kiện theo dõi điểm mua. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần tích lũy trong nền ngang 22,85–25,60 sau nhịp giảm, chưa phá biên trên nền; khung tháng còn trong pha giảm giá.",
+   "ghiChu": "Hồi theo nhóm bất động sản, định giá vừa; khối ngoại 5 phiên còn bán ròng nên chưa đủ điều kiện theo dõi điểm mua. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần tích lũy trong nền ngang 22,85–25,60 sau nhịp giảm, chưa vượt biên trên của nền; khung tháng còn đang giảm, chưa nên vội.",
    "doiTrend": false,
    "klTB": 3485390,
    "gtgdTB": 82.36,
@@ -442,7 +466,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn B",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "DXG",
@@ -462,7 +488,7 @@
    ],
    "tinhChon": false,
    "hang": 14,
-   "ghiChu": "Còn xa đỉnh 52 tuần, lợi nhuận 4 quý rất thấp khiến P/E cao bất thường; không vào nhóm theo dõi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần tích lũy quanh nền 9,75–11,10, chưa phá biên trên nền; khung tháng chưa xác định pha rõ vì mới đi ngang sau giảm dài.",
+   "ghiChu": "Còn xa đỉnh 52 tuần, lợi nhuận 4 quý rất thấp khiến P/E cao bất thường; không vào nhóm theo dõi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần tích lũy quanh nền 9,75–11,10, chưa vượt biên trên của nền; khung tháng chưa rõ xu hướng vì mới đi ngang sau giảm dài.",
    "doiTrend": false,
    "klTB": 5572700,
    "gtgdTB": 56.96,
@@ -476,7 +502,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn B",
-   "phaWyckoffThang": null
+   "phaWyckoffThang": null,
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "chưa rõ xu hướng"
   },
   {
    "ma": "TCH",
@@ -496,7 +524,7 @@
    ],
    "tinhChon": false,
    "hang": 15,
-   "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ. Giá hiện tại đã tăng 22,0% so với đáy đổi trend 10,00 ngày 27/07/2026. Đỉnh downtrend được xác định là 22,38 ngày 13/10/2025; giá đã giảm 55,3% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 45,5%. Pha Wyckoff: khung tuần tích lũy giai đoạn D, giá đã phá nền ngắn lên 13,90 và đang test lại; khung tháng đang tích lũy sau khi tạo đáy quanh 10,36.",
+   "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ. Giá hiện tại đã tăng 22,0% so với đáy đổi trend 10,00 ngày 27/07/2026. Đỉnh cũ trước nhịp giảm được xác định là 22,38 ngày 13/10/2025; giá đã giảm 55,3% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 45,5%. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng, giá đã vượt nền ngắn lên 13,90 và đang kiểm tra lại; khung tháng đang tích lũy sau khi tạo đáy quanh 10,36.",
    "doiTrend": false,
    "klTB": 6139660,
    "gtgdTB": 75.84,
@@ -510,7 +538,9 @@
    "giamTuDinhPct": 55.3,
    "trangThaiDinh": "xacDinh",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": "Tích lũy"
+   "phaWyckoffThang": "Tích lũy",
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "đang tích lũy, chờ tín hiệu tăng"
   },
   {
    "ma": "KDH",
@@ -530,7 +560,7 @@
    ],
    "tinhChon": false,
    "hang": 16,
-   "ghiChu": "Khối lượng cải thiện và khối ngoại 5 phiên dương nhẹ; ROE còn thấp nên chất lượng chưa đạt chuẩn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, giá liên tục tạo đáy thấp hơn và chưa có nền tích lũy.",
+   "ghiChu": "Khối lượng cải thiện và khối ngoại 5 phiên dương nhẹ; ROE còn thấp nên chất lượng chưa đạt chuẩn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, giá liên tục tạo đáy thấp hơn và chưa có nền tích lũy.",
    "doiTrend": false,
    "klTB": 7779190,
    "gtgdTB": 106.86,
@@ -544,7 +574,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VHM",
@@ -564,7 +596,7 @@
    ],
    "tinhChon": false,
    "hang": 17,
-   "ghiChu": "Tăng mạnh dẫn dắt ngành, song khối ngoại 5 phiên bán ròng rất lớn và giá đã bứt xa trong một phiên; chờ nền/test lại thay vì mua đuổi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng còn trong pha giảm giá, một phiên bật mạnh chưa đổi được cấu trúc giảm.",
+   "ghiChu": "Tăng mạnh dẫn dắt ngành, song khối ngoại 5 phiên bán ròng rất lớn và giá đã bứt xa trong một phiên; chờ nền/kiểm tra lại thay vì mua đuổi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng còn đang giảm, chưa nên vội, một phiên bật mạnh chưa đổi được cấu trúc giảm.",
    "doiTrend": false,
    "klTB": 8588660,
    "gtgdTB": 474.8,
@@ -578,7 +610,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "FPT",
@@ -598,7 +632,7 @@
    ],
    "tinhChon": true,
    "hang": 18,
-   "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; RS còn thấp, vùng mua theo dõi 45,00–47,40. Giá hiện tại đã tăng 9,0% so với đáy đổi trend 43,50 ngày 26/11/2026. Đỉnh downtrend được xác định là 115,42 ngày 23/01/2025; giá đã giảm 62,3% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 58,9%. Pha Wyckoff: khung tuần tích lũy giai đoạn D sớm, giá tạo đáy 43,50, khối lượng tăng khi hồi và đang rời vùng đáy; khung tháng còn trong pha giảm giá của chu kỳ lớn, chưa xác nhận đảo chiều dài hạn.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; sức mạnh giá còn thấp, vùng mua theo dõi 45,00–47,40. Giá hiện tại đã tăng 9,0% so với đáy đổi trend 43,50 ngày 26/11/2026. Đỉnh cũ trước nhịp giảm được xác định là 115,42 ngày 23/01/2025; giá đã giảm 62,3% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 58,9%. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng, giá tạo đáy 43,50, khối lượng tăng khi hồi và đang rời vùng đáy; khung tháng còn đang giảm trong chu kỳ lớn, chưa nên vội, chưa xác nhận đảo chiều dài hạn.",
    "doiTrend": true,
    "klTB": 14330570,
    "gtgdTB": 661.01,
@@ -612,7 +646,9 @@
    "giamTuDinhPct": 62.3,
    "trangThaiDinh": "xacDinh",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "CMG",
@@ -632,7 +668,7 @@
    ],
    "tinhChon": false,
    "hang": 19,
-   "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại. Giá hiện tại đã tăng 22,3% so với đáy đổi trend 15,90 ngày 26/11/2026. Đỉnh downtrend được xác định là 57,82 ngày 21/06/2024; giá đã giảm 72,5% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 66,4%. Pha Wyckoff: khung tuần tích lũy giai đoạn D sớm, giá tạo đáy quanh 15,90–16,10 rồi bật lên với khối lượng tăng mạnh; khung tháng còn trong pha giảm giá của chu kỳ lớn.",
+   "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại. Giá hiện tại đã tăng 22,3% so với đáy đổi trend 15,90 ngày 26/11/2026. Đỉnh cũ trước nhịp giảm được xác định là 57,82 ngày 21/06/2024; giá đã giảm 72,5% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 66,4%. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng, giá tạo đáy quanh 15,90–16,10 rồi bật lên với khối lượng tăng mạnh; khung tháng còn đang giảm trong chu kỳ lớn, chưa nên vội.",
    "doiTrend": false,
    "klTB": 1112820,
    "gtgdTB": 20.77,
@@ -646,7 +682,9 @@
    "giamTuDinhPct": 72.5,
    "trangThaiDinh": "xacDinh",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "POW",
@@ -666,7 +704,7 @@
    ],
    "tinhChon": false,
    "hang": 20,
-   "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm. Giá hiện tại đã tăng 8,3% so với đáy đổi trend 12,00 ngày 03/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Pha Wyckoff: khung tuần và khung tháng đều tích lũy ngang quanh 12,20–13,70, chưa phá biên trên nền.",
+   "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm. Giá hiện tại đã tăng 8,3% so với đáy đổi trend 12,00 ngày 03/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Xu hướng: khung tuần và khung tháng đều tích lũy ngang quanh 12,20–13,70, chưa vượt biên trên của nền.",
    "doiTrend": false,
    "klTB": 5136130,
    "gtgdTB": 67.24,
@@ -680,7 +718,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Tích lũy",
-   "phaWyckoffThang": "Tích lũy"
+   "phaWyckoffThang": "Tích lũy",
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "đang tích lũy, chờ tín hiệu tăng"
   },
   {
    "ma": "MWG",
@@ -700,7 +740,7 @@
    ],
    "tinhChon": true,
    "hang": 21,
-   "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/test lại 69,00–70,00 rồi mới xét điểm mua. Giá hiện tại đã tăng 5,7% so với đáy đổi trend 67,00 ngày 26/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Pha Wyckoff: khung tuần tích lũy giai đoạn D sớm, giá hồi từ đáy 67,00 và vượt vùng 69,70; khung tháng chưa xác định pha rõ vì mới chững lại sau nhịp giảm từ vùng cao.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/kiểm tra lại 69,00–70,00 rồi mới xét điểm mua. Giá hiện tại đã tăng 5,7% so với đáy đổi trend 67,00 ngày 26/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng, giá hồi từ đáy 67,00 và vượt vùng 69,70; khung tháng chưa rõ xu hướng vì mới chững lại sau nhịp giảm từ vùng cao.",
    "doiTrend": false,
    "klTB": 2962030,
    "gtgdTB": 203.71,
@@ -714,7 +754,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": null
+   "phaWyckoffThang": null,
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "chưa rõ xu hướng"
   },
   {
    "ma": "FRT",
@@ -734,7 +776,7 @@
    ],
    "tinhChon": false,
    "hang": 22,
-   "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi test 150–154 và giữ được nền. Giá hiện tại đã tăng 46,7% so với đáy đổi trend 105,00 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Pha Wyckoff: khung tuần đang đẩy giá, giá ở trên đường trung bình 30 tuần và gần vùng cao 52 tuần; khung tháng cũng trong pha đẩy giá.",
+   "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi giá kiểm tra lại 150–154 và giữ được nền. Giá hiện tại đã tăng 46,7% so với đáy đổi trend 105,00 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Xu hướng: khung tuần đang tăng mạnh, giá ở trên đường trung bình 30 tuần và gần vùng cao 52 tuần; khung tháng cũng đang tăng mạnh.",
    "doiTrend": false,
    "klTB": 520940,
    "gtgdTB": 79.67,
@@ -748,7 +790,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Đẩy giá giai đoạn E",
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "đang tăng mạnh",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "DMX",
@@ -768,7 +812,7 @@
    ],
    "tinhChon": false,
    "hang": 23,
-   "ghiChu": "Chất lượng và khối ngoại 5 phiên đều tốt, nhưng thanh khoản thường ngày mỏng; vùng mua theo dõi khi test 74,70–75,30, chưa tinh chọn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: chưa xác định pha ở cả khung tuần và khung tháng vì dữ liệu còn ngắn, giá mới đi ngang trong nền 73,50–77,50.",
+   "ghiChu": "Chất lượng và khối ngoại 5 phiên đều tốt, nhưng thanh khoản thường ngày mỏng; vùng mua theo dõi khi giá kiểm tra lại 74,70–75,30, chưa tinh chọn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: chưa rõ xu hướng ở cả khung tuần và khung tháng vì dữ liệu còn ngắn, giá mới đi ngang trong nền 73,50–77,50.",
    "doiTrend": false,
    "klTB": 257620,
    "gtgdTB": 19.39,
@@ -782,7 +826,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": null,
-   "phaWyckoffThang": null
+   "phaWyckoffThang": null,
+   "phaKhachTuan": "chưa rõ xu hướng",
+   "phaKhachThang": "chưa rõ xu hướng"
   },
   {
    "ma": "DGW",
@@ -802,7 +848,7 @@
    ],
    "tinhChon": true,
    "hang": 24,
-   "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 37,50–38,65, chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng; vùng mua trong nền khi test giữ nền với khối lượng cạn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần còn giảm giá sau nhịp rơi từ 47,25, mới hồi nhẹ quanh 37,25–38,70; khung tháng chưa xác định pha rõ.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Nền đẹp 37,50–38,65, chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng; vùng mua trong nền khi giá kiểm tra lại và giữ được nền với khối lượng cạn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần còn đang giảm, chưa nên vội sau nhịp rơi từ 47,25, mới hồi nhẹ quanh 37,25–38,70; khung tháng chưa rõ xu hướng.",
    "doiTrend": false,
    "klTB": 828010,
    "gtgdTB": 31.2,
@@ -816,7 +862,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": null
+   "phaWyckoffThang": null,
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "chưa rõ xu hướng"
   },
   {
    "ma": "VNM",
@@ -836,7 +884,7 @@
    ],
    "tinhChon": true,
    "hang": 25,
-   "ghiChu": "⭐ ứng viên tinh chọn — Chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng mạnh; vùng mua theo dõi 54,00–55,30 khi cung cạn và giá giữ nền. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần tích lũy giai đoạn C, giá test đáy 51,10–51,40 rồi hồi, chưa phá biên trên nền ngắn 55,30–55,40; khung tháng vẫn trong vùng tích lũy ngang.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Chất lượng đạt chuẩn, khối ngoại 5 phiên mua ròng mạnh; vùng mua theo dõi 54,00–55,30 khi cung cạn và giá giữ nền. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần tích lũy, vừa rũ bỏ xong, giá kiểm tra đáy 51,10–51,40 rồi hồi, chưa vượt biên trên của nền ngắn 55,30–55,40; khung tháng vẫn trong vùng tích lũy ngang.",
    "doiTrend": false,
    "klTB": 2599660,
    "gtgdTB": 141.15,
@@ -850,7 +898,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn C",
-   "phaWyckoffThang": "Tích lũy"
+   "phaWyckoffThang": "Tích lũy",
+   "phaKhachTuan": "tích lũy, vừa rũ bỏ xong",
+   "phaKhachThang": "đang tích lũy, chờ tín hiệu tăng"
   },
   {
    "ma": "NAF",
@@ -870,7 +920,7 @@
    ],
    "tinhChon": true,
    "hang": 26,
-   "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát vùng cao nhất 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi test 51,80–53,10, không đuổi khi giá sát vùng cao. Giá hiện tại đã tăng 10,9% so với đáy đổi trend 47,90 ngày 13/10/2026. Pha Wyckoff: khung tuần tích lũy giai đoạn D chuyển sang đẩy giá, nền phẳng quanh 48,00 đã bị phá lên với khối lượng tăng; khung tháng cũng đang ở giai đoạn D của vùng tích lũy dài.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát vùng cao nhất 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi giá kiểm tra lại 51,80–53,10, không đuổi khi giá sát vùng cao. Giá hiện tại đã tăng 10,9% so với đáy đổi trend 47,90 ngày 13/10/2026. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng mạnh, nền phẳng quanh 48,00 đã bị vượt lên với khối lượng tăng; khung tháng cũng tích lũy cuối, bắt đầu tăng sau vùng tích lũy dài.",
    "doiTrend": true,
    "klTB": 769770,
    "gtgdTB": 39.32,
@@ -884,7 +934,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": "Tích lũy giai đoạn D"
+   "phaWyckoffThang": "Tích lũy giai đoạn D",
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "tích lũy cuối, bắt đầu tăng"
   },
   {
    "ma": "BAF",
@@ -904,7 +956,7 @@
    ],
    "tinhChon": false,
    "hang": 27,
-   "ghiChu": "Gần vùng cao nhất 52 tuần nhưng lợi nhuận 4 quý rất thấp, P/E cực cao và khối ngoại bán ròng; không vào nhóm theo dõi. Mã này chưa đổi trend. Pha Wyckoff: khung tuần chưa xác định pha, giá đi ngang vùng cao 29,20–31,05, chưa rõ tái tích lũy hay phân phối; khung tháng vẫn trong nhịp đẩy giá chậm của chu kỳ lớn.",
+   "ghiChu": "Gần vùng cao nhất 52 tuần nhưng lợi nhuận 4 quý rất thấp, P/E cực cao và khối ngoại bán ròng; không vào nhóm theo dõi. Mã này chưa đổi trend. Xu hướng: khung tuần chưa rõ xu hướng, giá đi ngang vùng cao 29,20–31,05, chưa rõ đang tích lũy lại hay phân phối (bán ra ở vùng cao); khung tháng vẫn trong nhịp tăng chậm của chu kỳ lớn.",
    "doiTrend": false,
    "klTB": 965050,
    "gtgdTB": 29.55,
@@ -918,7 +970,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": null,
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "chưa rõ xu hướng",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "VPL",
@@ -938,7 +992,7 @@
    ],
    "tinhChon": false,
    "hang": 28,
-   "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng. Giá hiện tại đã tăng 38,6% so với đáy đổi trend 73,50 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Pha Wyckoff: khung tuần đang đẩy giá, giá liên tục tạo vùng cao mới trong 26 tuần; khung tháng cũng trong pha đẩy giá.",
+   "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng. Giá hiện tại đã tăng 38,6% so với đáy đổi trend 73,50 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh. Xu hướng: khung tuần đang tăng mạnh, giá liên tục tạo vùng cao mới trong 26 tuần; khung tháng cũng đang tăng mạnh.",
    "doiTrend": false,
    "klTB": 638530,
    "gtgdTB": 61.26,
@@ -952,7 +1006,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Đẩy giá giai đoạn E",
-   "phaWyckoffThang": "Đẩy giá"
+   "phaWyckoffThang": "Đẩy giá",
+   "phaKhachTuan": "đang tăng mạnh",
+   "phaKhachThang": "đang tăng mạnh"
   },
   {
    "ma": "TLG",
@@ -972,7 +1028,7 @@
    ],
    "tinhChon": true,
    "hang": 29,
-   "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: gần vùng cao nhất 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi test 56,20–57,00, không đuổi khi biến động lớn. Giá hiện tại đã tăng 24,3% so với đáy đổi trend 45,85 ngày 22/07/2026. Pha Wyckoff: khung tuần tích lũy giai đoạn D, giá phá biên trên nền 52,50–55,50 lên 57,00; khung tháng cũng ở giai đoạn D sau nền dài quanh 48,00–52,90.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: gần vùng cao nhất 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi giá kiểm tra lại 56,20–57,00, không đuổi khi biến động lớn. Giá hiện tại đã tăng 24,3% so với đáy đổi trend 45,85 ngày 22/07/2026. Xu hướng: khung tuần tích lũy cuối, bắt đầu tăng, giá vượt biên trên của nền 52,50–55,50 lên 57,00; khung tháng cũng tích lũy cuối, bắt đầu tăng sau nền dài quanh 48,00–52,90.",
    "doiTrend": true,
    "klTB": 499880,
    "gtgdTB": 28.08,
@@ -986,7 +1042,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Tích lũy giai đoạn D",
-   "phaWyckoffThang": "Tích lũy giai đoạn D"
+   "phaWyckoffThang": "Tích lũy giai đoạn D",
+   "phaKhachTuan": "tích lũy cuối, bắt đầu tăng",
+   "phaKhachThang": "tích lũy cuối, bắt đầu tăng"
   },
   {
    "ma": "GMD",
@@ -1006,7 +1064,7 @@
    ],
    "tinhChon": true,
    "hang": 30,
-   "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn, nền gần 47,35–49,50; vùng mua theo dõi khi test trong nền. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần giảm giá sau khi rời vùng cao 57,10, khối lượng tuần giảm lớn hơn tuần tăng; khung tháng cũng chuyển sang giảm giá.",
+   "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn, nền gần 47,35–49,50; vùng mua theo dõi khi giá kiểm tra lại trong nền. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần đang giảm, chưa nên vội sau khi rời vùng cao 57,10, khối lượng tuần giảm lớn hơn tuần tăng; khung tháng cũng chuyển sang xu hướng giảm.",
    "doiTrend": false,
    "klTB": 2132560,
    "gtgdTB": 104.35,
@@ -1020,7 +1078,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VND",
@@ -1040,7 +1100,7 @@
    ],
    "tinhChon": false,
    "hang": 31,
-   "ghiChu": "Tăng mạnh phiên cuối cùng ngành, song tổng tiền 5 phiên của ngành chứng khoán vẫn âm; ROE dưới chuẩn và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần tích lũy trong nền đáy 13,20–14,95 sau nhịp giảm, chưa phá biên trên nền; khung tháng còn trong pha giảm giá.",
+   "ghiChu": "Tăng mạnh phiên cuối cùng ngành, song tổng tiền 5 phiên của ngành chứng khoán vẫn âm; ROE dưới chuẩn và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần tích lũy trong nền đáy 13,20–14,95 sau nhịp giảm, chưa vượt biên trên của nền; khung tháng còn đang giảm, chưa nên vội.",
    "doiTrend": false,
    "klTB": 8819350,
    "gtgdTB": 118.59,
@@ -1054,7 +1114,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn B",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VIX",
@@ -1074,7 +1136,7 @@
    ],
    "tinhChon": false,
    "hang": 32,
-   "ghiChu": "Tăng gần trần phiên cuối với thanh khoản bùng nổ, nhưng tổng tiền 5 phiên của ngành chứng khoán vẫn rút ra, ROE thấp và khối ngoại 5 phiên âm; không đuổi nhịp tăng nóng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần tích lũy trong nền đáy 11,65–13,35 sau nhịp giảm, chưa phá biên trên nền; khung tháng còn trong pha giảm giá.",
+   "ghiChu": "Tăng gần trần phiên cuối với thanh khoản bùng nổ, nhưng tổng tiền 5 phiên của ngành chứng khoán vẫn rút ra, ROE thấp và khối ngoại 5 phiên âm; không đuổi nhịp tăng nóng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần tích lũy trong nền đáy 11,65–13,35 sau nhịp giảm, chưa vượt biên trên của nền; khung tháng còn đang giảm, chưa nên vội.",
    "doiTrend": false,
    "klTB": 27773030,
    "gtgdTB": 329.91,
@@ -1088,7 +1150,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn B",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "SHS",
@@ -1108,7 +1172,7 @@
    ],
    "tinhChon": false,
    "hang": 33,
-   "ghiChu": "Khối ngoại 5 phiên mua ròng và giá bứt mạnh phiên cuối, nhưng tiền 5 phiên của ngành chứng khoán vẫn âm và ROE thấp; đợi pullback/test lại vùng 11,80–12,50, không đuổi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần tích lũy trong nền đáy 11,70–13,83 sau nhịp giảm, chưa phá biên trên nền; khung tháng còn trong pha giảm giá.",
+   "ghiChu": "Khối ngoại 5 phiên mua ròng và giá bứt mạnh phiên cuối, nhưng tiền 5 phiên của ngành chứng khoán vẫn âm và ROE thấp; đợi pullback/kiểm tra lại vùng 11,80–12,50, không đuổi. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần tích lũy trong nền đáy 11,70–13,83 sau nhịp giảm, chưa vượt biên trên của nền; khung tháng còn đang giảm, chưa nên vội.",
    "doiTrend": false,
    "klTB": 6948627,
    "gtgdTB": 85.77,
@@ -1122,7 +1186,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Tích lũy giai đoạn B",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang tích lũy, chờ tín hiệu tăng",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "MBS",
@@ -1142,7 +1208,7 @@
    ],
    "tinhChon": false,
    "hang": 34,
-   "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành chứng khoán, nhưng tiền 5 phiên của ngành chưa quay lại; ROE chưa đạt chuẩn và khối ngoại 5 phiên còn âm nhẹ. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, giá mới chững quanh vùng đáy gần, chưa tạo nền xác nhận.",
+   "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành chứng khoán, nhưng tiền 5 phiên của ngành chưa quay lại; ROE chưa đạt chuẩn và khối ngoại 5 phiên còn âm nhẹ. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, giá mới chững quanh vùng đáy gần, chưa tạo nền xác nhận.",
    "doiTrend": false,
    "klTB": 2324474,
    "gtgdTB": 34.19,
@@ -1156,7 +1222,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "HPG",
@@ -1176,7 +1244,7 @@
    ],
    "tinhChon": false,
    "hang": 35,
-   "ghiChu": "Khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn và giá chạm mốc 20,00, nhưng tiền 5 phiên của ngành thép vẫn âm; vùng mua theo dõi khi test giữ mốc 20,00, chưa tinh chọn vì nền còn thấp. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần giảm giá và mới chững quanh 19,90–20,00, chưa tạo nền xác nhận; khung tháng còn trong pha giảm giá.",
+   "ghiChu": "Khối ngoại 5 phiên mua ròng, chất lượng đạt chuẩn và giá chạm mốc 20,00, nhưng tiền 5 phiên của ngành thép vẫn âm; vùng mua theo dõi khi giá kiểm tra lại và giữ được mốc 20,00, chưa tinh chọn vì nền còn thấp. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần đang giảm, chưa nên vội và mới chững quanh 19,90–20,00, chưa tạo nền xác nhận; khung tháng còn đang giảm, chưa nên vội.",
    "doiTrend": false,
    "klTB": 16562070,
    "gtgdTB": 330.44,
@@ -1190,7 +1258,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "HNM",
@@ -1210,7 +1280,7 @@
    ],
    "tinhChon": false,
    "hang": 36,
-   "ghiChu": "Gần vùng cao nhất 52 tuần nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy. Giá hiện tại đã tăng 24,7% so với đáy đổi trend 7,22 ngày 08/10/2026. Pha Wyckoff: khung tuần đẩy giá, giá rời nền 7,20–7,60 lên vùng cao nhất 52 tuần; khung tháng ở giai đoạn D của vùng tích lũy dài.",
+   "ghiChu": "Gần vùng cao nhất 52 tuần nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy. Giá hiện tại đã tăng 24,7% so với đáy đổi trend 7,22 ngày 08/10/2026. Xu hướng: khung tuần đang tăng mạnh, giá rời nền 7,20–7,60 lên vùng cao nhất 52 tuần; khung tháng tích lũy cuối, bắt đầu tăng sau vùng tích lũy dài.",
    "doiTrend": false,
    "klTB": 430982,
    "gtgdTB": 3.71,
@@ -1224,7 +1294,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDuChietKhau40",
    "phaWyckoffTuan": "Đẩy giá giai đoạn E",
-   "phaWyckoffThang": "Tích lũy giai đoạn D"
+   "phaWyckoffThang": "Tích lũy giai đoạn D",
+   "phaKhachTuan": "đang tăng mạnh",
+   "phaKhachThang": "tích lũy cuối, bắt đầu tăng"
   },
   {
    "ma": "BCM",
@@ -1244,7 +1316,7 @@
    ],
    "tinhChon": false,
    "hang": 37,
-   "ghiChu": "Hồi cùng ngành nhưng ROE dưới chuẩn và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá sâu, giá chưa tạo nền tích lũy.",
+   "ghiChu": "Hồi cùng ngành nhưng ROE dưới chuẩn và khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm sâu, chưa nên vội, giá chưa tạo nền tích lũy.",
    "doiTrend": false,
    "klTB": 436100,
    "gtgdTB": 14.22,
@@ -1258,7 +1330,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "VCI",
@@ -1278,7 +1352,7 @@
    ],
    "tinhChon": false,
    "hang": 38,
-   "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành, nhưng tiền 5 phiên của ngành chứng khoán vẫn rút ra; ROE dưới chuẩn, khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, giá liên tục tạo đáy thấp hơn.",
+   "ghiChu": "Tăng cùng nhịp bật phiên cuối của ngành, nhưng tiền 5 phiên của ngành chứng khoán vẫn rút ra; ROE dưới chuẩn, khối ngoại 5 phiên bán ròng. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, giá liên tục tạo đáy thấp hơn.",
    "doiTrend": false,
    "klTB": 8114650,
    "gtgdTB": 147.71,
@@ -1292,7 +1366,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   },
   {
    "ma": "SSI",
@@ -1312,7 +1388,7 @@
    ],
    "tinhChon": false,
    "hang": 39,
-   "ghiChu": "Chứng khoán bật mạnh phiên cuối nhưng tổng tiền 5 phiên của ngành vẫn rút ra; riêng mã này khối ngoại 5 phiên còn bán ròng và ROE dưới chuẩn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Pha Wyckoff: khung tuần và khung tháng đều trong pha giảm giá, giá còn dưới đường trung bình 30 tuần và chưa tạo nền.",
+   "ghiChu": "Chứng khoán bật mạnh phiên cuối nhưng tổng tiền 5 phiên của ngành vẫn rút ra; riêng mã này khối ngoại 5 phiên còn bán ròng và ROE dưới chuẩn. Mã này chưa đổi trend, nên chưa xác định đỉnh theo đáy. Xu hướng: khung tuần và khung tháng đều đang giảm, chưa nên vội, giá còn dưới đường trung bình 30 tuần và chưa tạo nền.",
    "doiTrend": false,
    "klTB": 16440800,
    "gtgdTB": 308.11,
@@ -1326,7 +1402,9 @@
    "giamTuDinhPct": null,
    "trangThaiDinh": "chuaDoiTrend",
    "phaWyckoffTuan": "Giảm giá",
-   "phaWyckoffThang": "Giảm giá"
+   "phaWyckoffThang": "Giảm giá",
+   "phaKhachTuan": "đang giảm, chưa nên vội",
+   "phaKhachThang": "đang giảm, chưa nên vội"
   }
  ]
 }
