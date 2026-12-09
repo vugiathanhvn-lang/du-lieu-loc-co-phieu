@@ -1,0 +1,625 @@
+{
+  "ngay": "08/12/2026",
+  "stocks": [
+    {
+      "ma": "FPT",
+      "nganh": "CNTT",
+      "gia": 47.85,
+      "pct": 1.27,
+      "pe": 8.8,
+      "roe": 23.7,
+      "rs": 21,
+      "ngoai": 536.8,
+      "buoc": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 1,
+      "ghiChu": "⭐ ứng viên tinh chọn — CNTT mạnh nhất phiên 08/12, ngoại tuần +536,8 tỷ, thử đổi trend; RS 21 thấp và xa đỉnh 52 tuần nên bước 2/4 chưa đạt."
+    },
+    {
+      "ma": "CMG",
+      "nganh": "CNTT",
+      "gia": 20.15,
+      "pct": 1.51,
+      "pe": 11.9,
+      "roe": 9.7,
+      "rs": 39,
+      "ngoai": 6.1,
+      "buoc": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 2,
+      "ghiChu": "Đại diện CNTT thanh khoản; ngoại 5 phiên +6,10 tỷ nhưng ROE 9,7% và RS 39, còn xa đỉnh 52 tuần nên panel/SEPA chưa đạt."
+    },
+    {
+      "ma": "ELC",
+      "nganh": "CNTT",
+      "gia": 10.6,
+      "pct": 0.95,
+      "pe": 9.1,
+      "roe": 8.9,
+      "rs": 20,
+      "ngoai": -0.63,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 3,
+      "ghiChu": "Đại diện CNTT; ROE 8,9%, RS 20, ngoại 5 phiên -0,63 tỷ, cách đỉnh 52 tuần -57,7% — panel yếu rõ."
+    },
+    {
+      "ma": "VGI",
+      "nganh": "Viễn thông",
+      "gia": 70.8,
+      "pct": -1.94,
+      "pe": 18.7,
+      "roe": 27.8,
+      "rs": 42,
+      "ngoai": 0,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 5,
+      "ghiChu": "Viễn thông dẫn dắt tuần trước nhưng P/E 18,7, RS 42, cách đỉnh 52 tuần -48,1%, chưa đổi trend, rủi ro thanh khoản/lượng cổ phiếu lưu hành tự do nên bước 4 không đạt."
+    },
+    {
+      "ma": "FOX",
+      "nganh": "Viễn thông",
+      "gia": 54.7,
+      "pct": -3.01,
+      "pe": 10.7,
+      "roe": 30.4,
+      "rs": 40,
+      "ngoai": 0.0,
+      "buoc": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 6,
+      "ghiChu": "Đại diện viễn thông; panel RS 40, P/E 10,7, ROE 30,4%; ngoại 5 phiên 0,00 tỷ, cách đỉnh 52 tuần -50,2%. Thanh khoản mỏng nhất còn trong tool, cần để mắt."
+    },
+    {
+      "ma": "CTR",
+      "nganh": "Viễn thông / hạ tầng số",
+      "gia": 59.8,
+      "pct": 1.53,
+      "pe": 11.4,
+      "roe": 30.3,
+      "rs": 26,
+      "ngoai": -0.51,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 7,
+      "ghiChu": "Giữ sắc xanh phiên 08/12; ROE 30,3% nhưng RS 26, ngoại 5 phiên -0,51 tỷ, cách đỉnh 52 tuần -39,7%."
+    },
+    {
+      "ma": "MWG",
+      "nganh": "Bán lẻ",
+      "gia": 69.1,
+      "pct": 0.58,
+      "pe": 9.1,
+      "roe": 26.6,
+      "rs": 46,
+      "ngoai": 0.7,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 8,
+      "ghiChu": "⭐ ứng viên tinh chọn — Nền tích lũy 67,50–70,00; ngoại tuần chỉ +0,7 tỷ, gần trung tính, cách đỉnh 52 tuần -24,7%, cần xác nhận giá/khối lượng."
+    },
+    {
+      "ma": "DMX",
+      "nganh": "Bán lẻ",
+      "gia": 76.0,
+      "pct": 1.47,
+      "pe": 16.6,
+      "roe": 31.1,
+      "rs": 71,
+      "ngoai": 57.7,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 9,
+      "ghiChu": "⭐ ứng viên tinh chọn — Chỉ theo dõi vùng giá thử 74,70–75,30; panel RS 71, P/E 16,6, ROE 31,1%, ngoại 5 phiên +57,7 tỷ nhờ phiên 08/12; tự doanh bán ròng 70 tỷ và cách đỉnh 52 tuần -12,1% nên không đuổi giá."
+    },
+    {
+      "ma": "DGW",
+      "nganh": "Bán lẻ / phân phối công nghệ",
+      "gia": 38.65,
+      "pct": 1.31,
+      "pe": 9.1,
+      "roe": 28.3,
+      "rs": 55,
+      "ngoai": 21.59,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 10,
+      "ghiChu": "⭐ ứng viên tinh chọn — Theo dõi vùng giá thử 38,15–38,65; panel RS 55, P/E 9,1, ROE 28,3%, ngoại 5 phiên +21,59 tỷ; cách đỉnh 52 tuần -30,1%."
+    },
+    {
+      "ma": "FRT",
+      "nganh": "Bán lẻ",
+      "gia": 153.0,
+      "pct": -3.16,
+      "pe": 20.1,
+      "roe": 26.7,
+      "rs": 94,
+      "ngoai": 18.02,
+      "buoc": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 11,
+      "ghiChu": "RS 94 và ngoại 5 phiên +18,02 tỷ, cách đỉnh 52 tuần -11,2%; P/E 20,1 vượt ngưỡng panel 20 nên bước 4 chưa đạt."
+    },
+    {
+      "ma": "PNJ",
+      "nganh": "Bán lẻ",
+      "gia": 11.1,
+      "pct": -6.33,
+      "pe": 3.4,
+      "roe": 13.4,
+      "rs": 5,
+      "ngoai": -50.55,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 12,
+      "ghiChu": "⚠ Số PNJ cần kiểm chứng lại: giá hiện tại 11,10 so với đỉnh 52 tuần 84,67, RS 5, ngoại 5 phiên -50,55 tỷ — không dùng mù các số này."
+    },
+    {
+      "ma": "KLB",
+      "nganh": "Ngân hàng",
+      "gia": 17.65,
+      "pct": 6.97,
+      "pe": 6.62,
+      "roe": 22.87,
+      "rs": 99,
+      "ngoai": -27.2,
+      "buoc": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 13,
+      "ghiChu": "⭐ ứng viên tinh chọn — Vượt đỉnh 52 tuần, RS 99; đã chạy xa nền, chỉ theo dõi retest quanh 16,50 với khối lượng cạn, không đuổi trần."
+    },
+    {
+      "ma": "TCB",
+      "nganh": "Ngân hàng",
+      "gia": 20.85,
+      "pct": -1.18,
+      "pe": 7.7,
+      "roe": 15.2,
+      "rs": 61,
+      "ngoai": 221.6,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 14,
+      "ghiChu": "⭐ ứng viên tinh chọn — Ngoại tuần +221,6 tỷ, cung cạn dần; còn dưới MA50 21,59, cách đỉnh 52 tuần -16,4%, theo dõi 20,50–20,80, chưa xác nhận đổi trend."
+    },
+    {
+      "ma": "MBB",
+      "nganh": "Ngân hàng",
+      "gia": 18.45,
+      "pct": 0.0,
+      "pe": 5.7,
+      "roe": 21.9,
+      "rs": 48,
+      "ngoai": 116.9,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 15,
+      "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản 7,81 triệu cp, ngoại 5 phiên +116,9 tỷ; panel RS 48, P/E 5,7, ROE 21,9%; theo dõi vùng giá thử 18,20–18,50, cách đỉnh 52 tuần -21,9%."
+    },
+    {
+      "ma": "CTG",
+      "nganh": "Ngân hàng",
+      "gia": 29.75,
+      "pct": -1.33,
+      "pe": 5.4,
+      "roe": 22.5,
+      "rs": 50,
+      "ngoai": 95.5,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 16,
+      "ghiChu": "⭐ ứng viên tinh chọn — Thanh khoản 4,27 triệu cp, ngoại 5 phiên +95,5 tỷ; panel RS 50, P/E 5,4, ROE 22,5%; theo dõi nền 29,65–30,10, cách đỉnh 52 tuần -30,6%."
+    },
+    {
+      "ma": "ACB",
+      "nganh": "Ngân hàng",
+      "gia": 20.0,
+      "pct": -0.5,
+      "pe": 7.2,
+      "roe": 16.5,
+      "rs": 51,
+      "ngoai": -14.95,
+      "buoc": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 17,
+      "ghiChu": "Ngân hàng thanh khoản; panel RS 51, P/E 7,2, ROE 16,5% nhưng ngoại 5 phiên -14,95 tỷ, cách đỉnh 52 tuần -16,1%."
+    },
+    {
+      "ma": "VPB",
+      "nganh": "Ngân hàng",
+      "gia": 19.7,
+      "pct": -2.23,
+      "pe": 6.3,
+      "roe": 17.3,
+      "rs": 45,
+      "ngoai": -17.13,
+      "buoc": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 18,
+      "ghiChu": "Đại diện ngân hàng thanh khoản; panel RS 45, P/E 6,3, ROE 17,3% nhưng ngoại 5 phiên -17,13 tỷ, cách đỉnh 52 tuần -21,0%."
+    },
+    {
+      "ma": "BID",
+      "nganh": "Ngân hàng",
+      "gia": 24.5,
+      "pct": -1.53,
+      "pe": 5.5,
+      "roe": 18.7,
+      "rs": 28,
+      "ngoai": -24.85,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 19,
+      "ghiChu": "Đại diện ngân hàng vốn hóa lớn; ROE 18,7% nhưng RS 28, ngoại 5 phiên -24,85 tỷ, cách đỉnh 52 tuần -44,8%."
+    },
+    {
+      "ma": "BVH",
+      "nganh": "Bảo hiểm",
+      "gia": 57.4,
+      "pct": -2.38,
+      "pe": 12.1,
+      "roe": 13.6,
+      "rs": 58,
+      "ngoai": -42.49,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 20,
+      "ghiChu": "Đại diện bảo hiểm vốn hóa lớn; RS 58 nhưng ROE 13,6%, ngoại 5 phiên -42,49 tỷ, cách đỉnh 52 tuần -34,2%."
+    },
+    {
+      "ma": "GVR",
+      "nganh": "Hóa chất / cao su",
+      "gia": 29.2,
+      "pct": 1.39,
+      "pe": 13.3,
+      "roe": 13.1,
+      "rs": 56,
+      "ngoai": -0.01,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 22,
+      "ghiChu": "Giữ sắc xanh và thanh khoản khá; RS 56 nhưng ROE 13,1%, ngoại 5 phiên -0,01 tỷ, còn xa đỉnh 52 tuần."
+    },
+    {
+      "ma": "DGC",
+      "nganh": "Hóa chất",
+      "gia": 33.05,
+      "pct": -2.22,
+      "pe": 6.6,
+      "roe": 12.8,
+      "rs": 36,
+      "ngoai": -20.2,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 23,
+      "ghiChu": "Đã loại khỏi ứng viên: RS 36, ngoại tuần âm, cách đỉnh 52 tuần -56,6%, nhịp bật bị bán ngược, chưa tới vùng theo dõi điểm mua."
+    },
+    {
+      "ma": "DCM",
+      "nganh": "Hóa chất / phân bón",
+      "gia": 28.5,
+      "pct": -3.72,
+      "pe": 5.6,
+      "roe": 23.8,
+      "rs": 39,
+      "ngoai": -38.22,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 24,
+      "ghiChu": "Đại diện hóa chất; P/E 5,6, ROE 23,8% nhưng RS 39, ngoại 5 phiên -38,22 tỷ, cách đỉnh 52 tuần -43,0%."
+    },
+    {
+      "ma": "GAS",
+      "nganh": "Tiện ích / khí",
+      "gia": 72.9,
+      "pct": 1.96,
+      "pe": 11.9,
+      "roe": 20.9,
+      "rs": 53,
+      "ngoai": 10.61,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 25,
+      "ghiChu": "Panel  RS 53, P/E 11,9, ROE 20,9%, ngoại 5 phiên +10,61 tỷ; cách đỉnh 52 tuần -42,9%, lượng cổ phiếu lưu hành tự do vẫn cần để mắt riêng."
+    },
+    {
+      "ma": "POW",
+      "nganh": "Tiện ích / điện",
+      "gia": 12.9,
+      "pct": -0.77,
+      "pe": 5.7,
+      "roe": 16.7,
+      "rs": 82,
+      "ngoai": -1.78,
+      "buoc": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 26,
+      "ghiChu": "Đại diện điện thanh khoản; panel RS 82, P/E 5,7, ROE 16,7% nhưng ngoại 5 phiên -1,78 tỷ, cách đỉnh 52 tuần -23,4%."
+    },
+    {
+      "ma": "REE",
+      "nganh": "Tiện ích / điện nước",
+      "gia": 43.3,
+      "pct": -1.7,
+      "pe": 9.8,
+      "roe": 10.9,
+      "rs": 43,
+      "ngoai": -0.12,
+      "buoc": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 27,
+      "ghiChu": "Đại diện tiện ích; RS 43 nhưng ROE 10,9%, ngoại 5 phiên -0,12 tỷ, cách đỉnh 52 tuần -32,9%."
+    },
+    {
+      "ma": "VNM",
+      "nganh": "Thực phẩm & đồ uống",
+      "gia": 54.9,
+      "pct": -0.72,
+      "pe": 10.1,
+      "roe": 29.9,
+      "rs": 68,
+      "ngoai": 152.2,
+      "buoc": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "tinhChon": true,
+      "hang": 28,
+      "ghiChu": "⭐ ứng viên tinh chọn — Cạn cung, RS 68, ngoại tuần +152,2 tỷ; vùng theo dõi 54,00–55,30, cách đỉnh 52 tuần -21,5%. Ngành thiết yếu yếu phiên 08/12 nên không nâng trạng thái sớm."
+    },
+    {
+      "ma": "SAB",
+      "nganh": "Thực phẩm & đồ uống",
+      "gia": 44.1,
+      "pct": -0.34,
+      "pe": 12.2,
+      "roe": 19.7,
+      "rs": 78,
+      "ngoai": -0.14,
+      "buoc": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 29,
+      "ghiChu": "Đại diện thực phẩm & đồ uống; panel RS 78, P/E 12,2, ROE 19,7% nhưng ngoại 5 phiên -0,14 tỷ, cách đỉnh 52 tuần -17,4%."
+    },
+    {
+      "ma": "QNS",
+      "nganh": "Thực phẩm & đồ uống",
+      "gia": 49.9,
+      "pct": 1.22,
+      "pe": 9.1,
+      "roe": 19.3,
+      "rs": 87,
+      "ngoai": -29.15,
+      "buoc": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 30,
+      "ghiChu": "Gần đỉnh 52 tuần nhất trong nhóm xác nhận (-6,0%), RS 87, P/E 9,1, ROE 19,3%; ngoại 5 phiên -29,15 tỷ nên chưa đạt bước 2/3."
+    },
+    {
+      "ma": "VPI",
+      "nganh": "Bất động sản",
+      "gia": 62.2,
+      "pct": 3.49,
+      "pe": 78.3,
+      "roe": 5.5,
+      "rs": 94,
+      "ngoai": -29.39,
+      "buoc": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 31,
+      "ghiChu": "SEPA vượt đỉnh 52 tuần, RS 94 nhưng bất động sản bị rút tiền, P/E 78,3, ROE 5,5%, ngoại 5 phiên -29,39 tỷ; không vào ứng viên."
+    },
+    {
+      "ma": "HPG",
+      "nganh": "Thép / tài nguyên cơ bản",
+      "gia": 19.7,
+      "pct": -1.99,
+      "pe": 6.1,
+      "roe": 19.8,
+      "rs": 42,
+      "ngoai": 78.6,
+      "buoc": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 34,
+      "ghiChu": "Ngoại tuần +78,6 tỷ và panel khá, nhưng sát đáy 52 tuần, RS 42, chưa đổi trend; đã loại khỏi ứng viên."
+    },
+    {
+      "ma": "GMD",
+      "nganh": "Logistics / cảng biển",
+      "gia": 48.5,
+      "pct": -1.12,
+      "pe": 12.0,
+      "roe": 17.2,
+      "rs": 70,
+      "ngoai": 69.69,
+      "buoc": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "tinhChon": false,
+      "hang": 35,
+      "ghiChu": "Ngoại 5 phiên +69,69 tỷ; panel RS 70, P/E 12,0, ROE 17,2%; cách đỉnh 52 tuần -16,3% nên chưa đạt SEPA cận đỉnh."
+    }
+  ]
+}
