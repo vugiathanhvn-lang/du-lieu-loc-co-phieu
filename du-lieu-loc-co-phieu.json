@@ -20,17 +20,19 @@
       ],
       "tinhChon": false,
       "hang": 1,
-      "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi. Giá hiện tại đã tăng 30,9% so với đáy đổi trend 11,84 ngày 26/08/2026. Đã vượt đỉnh downtrend 12,61 ngày 16/07/2026, giá hiện tại cao hơn đỉnh cũ 22,9%.",
+      "ghiChu": "Giá quanh vùng cao nhất sau điều chỉnh quyền, nhưng số liệu bị nhiễu bởi đợt quyền mua/thưởng và khối ngoại 5 phiên bán ròng mạnh; chưa xếp vào nhóm theo dõi. Giá hiện tại đã tăng 30,9% so với đáy đổi trend 11,84 ngày 26/08/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 10233670,
       "gtgdTB": 153.84,
       "dayDoiTrendGia": 11.84,
       "dayDoiTrendNgay": "26/08/2026",
       "tangTuDayDoiTrend": 30.9,
-      "dinhDowntrendGia": 12.614,
-      "dinhDowntrendNgay": "16/07/2026",
-      "vuotDinhDowntrend": true,
-      "cachDinhPct": 22.9
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "MBB",
@@ -60,7 +62,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "CTG",
@@ -90,7 +94,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "KLB",
@@ -110,17 +116,19 @@
       ],
       "tinhChon": false,
       "hang": 4,
-      "ghiChu": "Vượt đỉnh 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/test sâu quanh 16,50, tuyệt đối không đuổi trần. Giá hiện tại đã tăng 84,8% so với đáy đổi trend 10,20 ngày 23/11/2026. Đã vượt đỉnh downtrend 14,02 ngày 16/01/2026, giá hiện tại cao hơn đỉnh cũ 34,5%.",
+      "ghiChu": "Vượt đỉnh 52 tuần và trần nhiều phiên nhưng giá đã chạy quá xa nền, khối ngoại 5 phiên bán ròng; đợi pullback/test sâu quanh 16,50, tuyệt đối không đuổi trần. Giá hiện tại đã tăng 84,8% so với đáy đổi trend 10,20 ngày 23/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 2266640,
       "gtgdTB": 32.51,
       "dayDoiTrendGia": 10.2,
       "dayDoiTrendNgay": "23/11/2026",
       "tangTuDayDoiTrend": 84.8,
-      "dinhDowntrendGia": 14.015,
-      "dinhDowntrendNgay": "16/01/2026",
-      "vuotDinhDowntrend": true,
-      "cachDinhPct": 34.5
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "TCB",
@@ -140,17 +148,19 @@
       ],
       "tinhChon": true,
       "hang": 5,
-      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 20,50–21,05 và cung cạn. Giá hiện tại đã tăng 7,1% so với đáy đổi trend 19,65 ngày 26/11/2026. Chưa vượt đỉnh downtrend 26,97 ngày 13/10/2025, giá hiện tại còn cách đỉnh 21,9%.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Khối ngoại 5 phiên mua ròng mạnh, chất lượng đạt chuẩn; vùng mua theo dõi khi test lại 20,50–21,05 và cung cạn. Giá hiện tại đã tăng 7,1% so với đáy đổi trend 19,65 ngày 26/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 14734820,
       "gtgdTB": 308.18,
       "dayDoiTrendGia": 19.65,
       "dayDoiTrendNgay": "26/11/2026",
       "tangTuDayDoiTrend": 7.1,
-      "dinhDowntrendGia": 26.967,
-      "dinhDowntrendNgay": "13/10/2025",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -21.9
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "ACB",
@@ -180,7 +190,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VPB",
@@ -210,7 +222,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VCB",
@@ -240,7 +254,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "BID",
@@ -270,7 +286,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VIC",
@@ -290,17 +308,19 @@
       ],
       "tinhChon": false,
       "hang": 10,
-      "ghiChu": "Cận đỉnh 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá. Giá hiện tại đã tăng 23,7% so với đáy đổi trend 198,00 ngày 17/08/2026. Đã vượt đỉnh downtrend 230,50 ngày 24/06/2026, giá hiện tại cao hơn đỉnh cũ 6,3%.",
+      "ghiChu": "Cận đỉnh 52 tuần nhưng P/E rất cao và khối ngoại 5 phiên bán ròng mạnh; đợi pullback về vùng 240–245 và ổn định lại, không đuổi giá. Giá hiện tại đã tăng 23,7% so với đáy đổi trend 198,00 ngày 17/08/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 1912570,
       "gtgdTB": 451.66,
       "dayDoiTrendGia": 198.0,
       "dayDoiTrendNgay": "17/08/2026",
       "tangTuDayDoiTrend": 23.7,
-      "dinhDowntrendGia": 230.5,
-      "dinhDowntrendNgay": "24/06/2026",
-      "vuotDinhDowntrend": true,
-      "cachDinhPct": 6.3
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "NVL",
@@ -330,7 +350,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VPI",
@@ -350,17 +372,19 @@
       ],
       "tinhChon": false,
       "hang": 12,
-      "ghiChu": "Sát đỉnh 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua. Giá hiện tại đã tăng 41,8% so với đáy đổi trend 43,73 ngày 16/10/2026. Đã vượt đỉnh downtrend 57,36 ngày 17/09/2026, giá hiện tại cao hơn đỉnh cũ 8,1%.",
+      "ghiChu": "Sát đỉnh 52 tuần và sức mạnh giá cao, nhưng P/E cực cao, ROE thấp, khối ngoại 5 phiên bán ròng mạnh; không theo dõi điểm mua. Giá hiện tại đã tăng 41,8% so với đáy đổi trend 43,73 ngày 16/10/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 1595800,
       "gtgdTB": 93.0,
       "dayDoiTrendGia": 43.73,
       "dayDoiTrendNgay": "16/10/2026",
       "tangTuDayDoiTrend": 41.8,
-      "dinhDowntrendGia": 57.364,
-      "dinhDowntrendNgay": "17/09/2026",
-      "vuotDinhDowntrend": true,
-      "cachDinhPct": 8.1
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "VRE",
@@ -390,7 +414,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "DXG",
@@ -420,7 +446,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "TCH",
@@ -440,7 +468,7 @@
       ],
       "tinhChon": false,
       "hang": 15,
-      "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ. Giá hiện tại đã tăng 22,0% so với đáy đổi trend 10,00 ngày 27/07/2026. Chưa vượt đỉnh downtrend 22,38 ngày 13/10/2025, giá hiện tại còn cách đỉnh 45,5%.",
+      "ghiChu": "Giá hồi khá, nhưng ROE thấp và khối ngoại 5 phiên gần như trung tính âm nhẹ. Giá hiện tại đã tăng 22,0% so với đáy đổi trend 10,00 ngày 27/07/2026. Đỉnh downtrend được xác định là 22,38 ngày 13/10/2025; giá đã giảm 55,3% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 45,5%.",
       "doiTrend": false,
       "klTB": 6139660,
       "gtgdTB": 75.84,
@@ -450,7 +478,9 @@
       "dinhDowntrendGia": 22.382,
       "dinhDowntrendNgay": "13/10/2025",
       "vuotDinhDowntrend": false,
-      "cachDinhPct": -45.5
+      "cachDinhPct": -45.5,
+      "giamTuDinhPct": 55.3,
+      "trangThaiDinh": "xacDinh"
     },
     {
       "ma": "KDH",
@@ -480,7 +510,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VHM",
@@ -510,7 +542,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "FPT",
@@ -530,7 +564,7 @@
       ],
       "tinhChon": true,
       "hang": 18,
-      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; RS còn thấp, vùng mua theo dõi 45,00–47,40. Giá hiện tại đã tăng 9,0% so với đáy đổi trend 43,50 ngày 26/11/2026. Chưa vượt đỉnh downtrend 115,42 ngày 23/01/2025, giá hiện tại còn cách đỉnh 58,9%.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: khối ngoại 5 phiên mua ròng mạnh nhất danh sách, giá bị bán trong phiên rồi hồi đóng cửa; RS còn thấp, vùng mua theo dõi 45,00–47,40. Giá hiện tại đã tăng 9,0% so với đáy đổi trend 43,50 ngày 26/11/2026. Đỉnh downtrend được xác định là 115,42 ngày 23/01/2025; giá đã giảm 62,3% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 58,9%.",
       "doiTrend": true,
       "klTB": 14330570,
       "gtgdTB": 661.01,
@@ -540,7 +574,9 @@
       "dinhDowntrendGia": 115.415,
       "dinhDowntrendNgay": "23/01/2025",
       "vuotDinhDowntrend": false,
-      "cachDinhPct": -58.9
+      "cachDinhPct": -58.9,
+      "giamTuDinhPct": 62.3,
+      "trangThaiDinh": "xacDinh"
     },
     {
       "ma": "CMG",
@@ -560,7 +596,7 @@
       ],
       "tinhChon": false,
       "hang": 19,
-      "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại. Giá hiện tại đã tăng 22,3% so với đáy đổi trend 15,90 ngày 26/11/2026. Chưa vượt đỉnh downtrend 57,82 ngày 21/06/2024, giá hiện tại còn cách đỉnh 66,4%.",
+      "ghiChu": "Ngành công nghệ hút tiền trong 5 phiên và giá đã tăng mạnh trước nhịp chỉnh phiên cuối; ROE còn dưới chuẩn nên chỉ theo dõi khi nền giá ổn định lại. Giá hiện tại đã tăng 22,3% so với đáy đổi trend 15,90 ngày 26/11/2026. Đỉnh downtrend được xác định là 57,82 ngày 21/06/2024; giá đã giảm 72,5% từ đỉnh xuống đáy đổi trend, hiện chưa vượt đỉnh và còn cách đỉnh 66,4%.",
       "doiTrend": false,
       "klTB": 1112820,
       "gtgdTB": 20.77,
@@ -570,7 +606,9 @@
       "dinhDowntrendGia": 57.822,
       "dinhDowntrendNgay": "21/06/2024",
       "vuotDinhDowntrend": false,
-      "cachDinhPct": -66.4
+      "cachDinhPct": -66.4,
+      "giamTuDinhPct": 72.5,
+      "trangThaiDinh": "xacDinh"
     },
     {
       "ma": "POW",
@@ -590,17 +628,19 @@
       ],
       "tinhChon": false,
       "hang": 20,
-      "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm. Giá hiện tại đã tăng 8,3% so với đáy đổi trend 12,00 ngày 03/11/2026. Chưa vượt đỉnh downtrend 16,55 ngày 03/03/2026, giá hiện tại còn cách đỉnh 21,5%.",
+      "ghiChu": "Điện/tiện ích thuộc nhóm hút tiền 5 phiên, chất lượng doanh nghiệp đạt chuẩn và sức mạnh giá cao; giá đi ngang quanh 13,00, chưa có vùng điểm mua rõ nên theo dõi thêm. Giá hiện tại đã tăng 8,3% so với đáy đổi trend 12,00 ngày 03/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 5136130,
       "gtgdTB": 67.24,
       "dayDoiTrendGia": 12.0,
       "dayDoiTrendNgay": "03/11/2026",
       "tangTuDayDoiTrend": 8.3,
-      "dinhDowntrendGia": 16.55,
-      "dinhDowntrendNgay": "03/03/2026",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -21.5
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "MWG",
@@ -620,17 +660,19 @@
       ],
       "tinhChon": true,
       "hang": 21,
-      "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/test lại 69,00–70,00 rồi mới xét điểm mua. Giá hiện tại đã tăng 5,7% so với đáy đổi trend 67,00 ngày 26/11/2026. Chưa vượt đỉnh downtrend 91,05 ngày 02/02/2026, giá hiện tại còn cách đỉnh 22,2%.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Giá đã vượt nền 67,50–70,00, chất lượng đạt chuẩn, khối ngoại 5 phiên gần trung tính; đợi pullback/test lại 69,00–70,00 rồi mới xét điểm mua. Giá hiện tại đã tăng 5,7% so với đáy đổi trend 67,00 ngày 26/11/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 2962030,
       "gtgdTB": 203.71,
       "dayDoiTrendGia": 67.0,
       "dayDoiTrendNgay": "26/11/2026",
       "tangTuDayDoiTrend": 5.7,
-      "dinhDowntrendGia": 91.048,
-      "dinhDowntrendNgay": "02/02/2026",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -22.2
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "FRT",
@@ -650,17 +692,19 @@
       ],
       "tinhChon": false,
       "hang": 22,
-      "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi test 150–154 và giữ được nền. Giá hiện tại đã tăng 46,7% so với đáy đổi trend 105,00 ngày 22/07/2026. Chưa vượt đỉnh downtrend 167,15 ngày 02/02/2026, giá hiện tại còn cách đỉnh 7,9%.",
+      "ghiChu": "Sức mạnh giá rất cao và khối ngoại 5 phiên mua ròng, nhưng P/E vừa vượt ngưỡng chất lượng; vùng mua theo dõi khi test 150–154 và giữ được nền. Giá hiện tại đã tăng 46,7% so với đáy đổi trend 105,00 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 520940,
       "gtgdTB": 79.67,
       "dayDoiTrendGia": 105.0,
       "dayDoiTrendNgay": "22/07/2026",
       "tangTuDayDoiTrend": 46.7,
-      "dinhDowntrendGia": 167.146,
-      "dinhDowntrendNgay": "02/02/2026",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -7.9
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "DMX",
@@ -690,7 +734,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "DGW",
@@ -720,7 +766,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VNM",
@@ -750,7 +798,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "NAF",
@@ -770,17 +820,19 @@
       ],
       "tinhChon": true,
       "hang": 26,
-      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát đỉnh 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi test 51,80–53,10, không đuổi sát đỉnh. Giá hiện tại đã tăng 10,9% so với đáy đổi trend 47,90 ngày 13/10/2026. Chưa vượt đỉnh downtrend 53,60 ngày 29/05/2026, giá hiện tại còn cách đỉnh 0,9%.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: sát đỉnh 52 tuần, ROE tốt, khối ngoại 5 phiên mua ròng; vùng mua theo dõi khi test 51,80–53,10, không đuổi sát đỉnh. Giá hiện tại đã tăng 10,9% so với đáy đổi trend 47,90 ngày 13/10/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": true,
       "klTB": 769770,
       "gtgdTB": 39.32,
       "dayDoiTrendGia": 47.9,
       "dayDoiTrendNgay": "13/10/2026",
       "tangTuDayDoiTrend": 10.9,
-      "dinhDowntrendGia": 53.6,
-      "dinhDowntrendNgay": "29/05/2026",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -0.9
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "BAF",
@@ -810,7 +862,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VPL",
@@ -830,17 +884,19 @@
       ],
       "tinhChon": false,
       "hang": 28,
-      "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng. Giá hiện tại đã tăng 38,6% so với đáy đổi trend 73,50 ngày 22/07/2026. Chưa vượt đỉnh downtrend 106,30 ngày 08/12/2025, giá hiện tại còn cách đỉnh 4,1%.",
+      "ghiChu": "Tăng mạnh theo nhóm tiêu dùng không thiết yếu, nhưng P/E rất cao, ROE thấp và khối ngoại 5 phiên bán ròng. Giá hiện tại đã tăng 38,6% so với đáy đổi trend 73,50 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 638530,
       "gtgdTB": 61.26,
       "dayDoiTrendGia": 73.5,
       "dayDoiTrendNgay": "22/07/2026",
       "tangTuDayDoiTrend": 38.6,
-      "dinhDowntrendGia": 106.3,
-      "dinhDowntrendNgay": "08/12/2025",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -4.1
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "TLG",
@@ -860,17 +916,19 @@
       ],
       "tinhChon": true,
       "hang": 29,
-      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: cận đỉnh 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi test 56,20–57,00, không đuổi khi biến động lớn. Giá hiện tại đã tăng 24,3% so với đáy đổi trend 45,85 ngày 22/07/2026. Chưa vượt đỉnh downtrend 57,60 ngày 08/12/2025, giá hiện tại còn cách đỉnh 1,0%.",
+      "ghiChu": "⭐ ứng viên tinh chọn — Điểm mua sớm theo hướng cạn cung, đổi trend/mua sớm: cận đỉnh 52 tuần, khối ngoại 5 phiên mua ròng, ROE tốt; vùng mua theo dõi khi test 56,20–57,00, không đuổi khi biến động lớn. Giá hiện tại đã tăng 24,3% so với đáy đổi trend 45,85 ngày 22/07/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": true,
       "klTB": 499880,
       "gtgdTB": 28.08,
       "dayDoiTrendGia": 45.85,
       "dayDoiTrendNgay": "22/07/2026",
       "tangTuDayDoiTrend": 24.3,
-      "dinhDowntrendGia": 57.601,
-      "dinhDowntrendNgay": "08/12/2025",
-      "vuotDinhDowntrend": false,
-      "cachDinhPct": -1.0
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "GMD",
@@ -900,7 +958,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VND",
@@ -930,7 +990,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VIX",
@@ -960,7 +1022,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "SHS",
@@ -990,7 +1054,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "MBS",
@@ -1020,7 +1086,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "HPG",
@@ -1050,7 +1118,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "HNM",
@@ -1070,17 +1140,19 @@
       ],
       "tinhChon": false,
       "hang": 36,
-      "ghiChu": "Cận đỉnh nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy. Giá hiện tại đã tăng 24,7% so với đáy đổi trend 7,22 ngày 08/10/2026. Đã vượt đỉnh downtrend 8,73 ngày 15/09/2026, giá hiện tại cao hơn đỉnh cũ 3,0%.",
+      "ghiChu": "Cận đỉnh nhưng thanh khoản sát ngưỡng tối thiểu, ROE thấp và khối ngoại không giao dịch; tín hiệu kém tin cậy. Giá hiện tại đã tăng 24,7% so với đáy đổi trend 7,22 ngày 08/10/2026. Mức giảm từ đỉnh quá khứ xuống đáy đổi trend chưa đủ chiết khấu 40% để xác định đỉnh.",
       "doiTrend": false,
       "klTB": 430982,
       "gtgdTB": 3.71,
       "dayDoiTrendGia": 7.22,
       "dayDoiTrendNgay": "08/10/2026",
       "tangTuDayDoiTrend": 24.7,
-      "dinhDowntrendGia": 8.734,
-      "dinhDowntrendNgay": "15/09/2026",
-      "vuotDinhDowntrend": true,
-      "cachDinhPct": 3.0
+      "dinhDowntrendGia": null,
+      "dinhDowntrendNgay": null,
+      "vuotDinhDowntrend": null,
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDuChietKhau40"
     },
     {
       "ma": "BCM",
@@ -1110,7 +1182,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "VCI",
@@ -1140,7 +1214,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     },
     {
       "ma": "SSI",
@@ -1170,7 +1246,9 @@
       "dinhDowntrendGia": null,
       "dinhDowntrendNgay": null,
       "vuotDinhDowntrend": null,
-      "cachDinhPct": null
+      "cachDinhPct": null,
+      "giamTuDinhPct": null,
+      "trangThaiDinh": "chuaDoiTrend"
     }
   ]
 }
