@@ -1,6 +1,15 @@
 {
   "baiViet": [
     {
+      "id": "phoi-do-003",
+      "tieuDe": "Chọn đầm dự tiệc cuối năm sao cho sang mà vẫn thoải mái",
+      "tomTat": "Ba dáng đầm dự tiệc dễ đẹp nhất mùa cuối năm: đầm ren tùng xòe, đầm lụa dáng dài và đầm nhún eo tôn dáng. Mẹo chọn màu theo tông da và phụ kiện vừa đủ để sang mà vẫn thoải mái suốt buổi tiệc.",
+      "anhBia": "https://vulinhshop.com/images/DN-008.jpg",
+      "link": "https://vulinhshop.com/#bai-viet-lam-dep",
+      "ngay": "17/12/2026",
+      "chuyenMuc": "Phối đồ"
+    },
+    {
       "id": "phoi-do-002",
       "tieuDe": "Cách phối áo khoác nữ mùa đông vừa ấm vừa thanh lịch",
       "tomTat": "Ba kiểu áo khoác dễ mặc nhất mùa lạnh: măng tô dáng dài, áo phao trần bông và cardigan len. Mẹo tạo lớp gọn gàng, chọn dáng và màu sắc để ấm mà vẫn thanh lịch.",
@@ -19,5 +28,5 @@
       "tomTat": "Ba công thức phối set bộ nữ dễ mặc, hợp nhiều dáng người: vest quần suông, cardigan quần baggy và set chân váy. Mẹo chọn màu, chất liệu để chỉn chu mà thoải mái cả ngày."
     }
   ],
-  "capNhat": "16/12/2026"
+  "capNhat": "17/12/2026"
 }
